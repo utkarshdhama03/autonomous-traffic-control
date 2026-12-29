@@ -50,7 +50,7 @@ def test_registry_keeps_versions_and_rolls_back(tmp_path: Path) -> None:
 def test_worse_candidate_is_rejected_in_simulation(tmp_path: Path) -> None:
     """The trained single-intersection policy against one that always picks its worst phase."""
     good = Path("results/policies/single_ippo.pt")
-    state = torch.load(good, weights_only=True)
+    state = torch.load(good, map_location="cpu", weights_only=True)
     last = max(k for k in state["model"] if k.startswith("phase_head") and k.endswith("weight"))
     state["model"][last] = -state["model"][last]
     bad = tmp_path / "bad.pt"
