@@ -1,0 +1,41 @@
+{
+  "active": "v0001",
+  "versions": [
+    {
+      "version": "v0001",
+      "parent": null,
+      "source": "results/policies/final_ippo.pt"
+    },
+    {
+      "version": "v0002",
+      "parent": "v0001",
+      "source": "results/policies/final_untrained_ippo.pt"
+    }
+  ],
+  "log": [
+    {
+      "utc": "2026-12-29T00:26:59Z",
+      "event": "activate",
+      "version": "v0001",
+      "replaces": null,
+      "why": "first version"
+    },
+    {
+      "utc": "2026-12-29T00:28:28Z",
+      "event": "reject",
+      "version": "v0002",
+      "replaces": "v0001",
+      "why": "not clearly faster",
+      "episodes": 10,
+      "active_time_in_system": 116.65309308890815,
+      "candidate_time_in_system": 170.7970956261216,
+      "difference": 54.14400253721349,
+      "ci95": [
+        52.163232506575085,
+        56.024013011463445
+      ],
+      "active_gridlock_rate": 0.0,
+      "candidate_gridlock_rate": 0.0
+    }
+  ]
+}

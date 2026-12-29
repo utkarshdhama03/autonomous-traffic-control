@@ -1,0 +1,8 @@
+# Added after M3 to test the gridlock question: base 6000 veh/h with a 20-minute peak at 1.6x
+# (9600 veh/h), between the no-gridlock (8000) and mostly-gridlock (10000) levels of
+# results/superseded/demand_sweep_train.md. Not used in the M3 tuning objective.
+name: g4_stress
+network: {kind: grid, rows: 4, cols: 4, block_length: 200, lanes: 2, turn_lanes: 1}
+demand:
+  rate_veh_per_hour: 6000
+  profile: [[0, 1.0], [900, 1.0], [1500, 1.6], [2700, 1.6], [3300, 1.0], [3600, 1.0]]

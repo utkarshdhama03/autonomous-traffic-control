@@ -1,0 +1,17 @@
+split: validation
+seeds:
+- 10000
+objective: mean over scenarios of mean time in system (s)
+best:
+  actuated:
+    max_out: 20
+    gap_vehicles: 0
+  fixed_time:
+    plans_dir: results/tuning_grid4p
+    cycle_multiplier: 3.0
+  max_pressure:
+    margin: 2
+  max_pressure_space:
+    space_threshold: 0.5
+    margin: 2
+wall_s: 1737.4

@@ -1,0 +1,26 @@
+# Continuous learning demonstration (M7): the active policy meets traffic it saw little of (accidents,
+# road works, bad weather on the 4-phase grid); a copy is fine-tuned on it and must pass the check.
+name: demo
+start: results/policies/final_ippo.pt
+recent:
+  - configs/scenarios/grid4p/accident.yaml
+  - configs/scenarios/grid4p/construction.yaml
+  - configs/scenarios/grid4p/bad_weather.yaml
+recent_seeds: [9000, 9001]
+train:
+  name: candidate
+  env: {horizon: 3600}
+  ppo: {lr: 0.0001, minibatch: 4096, epochs: 4, ent_coef: 0.005, hidden: 64, value_norm: true}
+  iterations: 15
+  episodes_per_iter: 8
+  workers: 8
+  seed: 3   # its own block of training traffic
+check:
+  - configs/scenarios/grid4p/normal.yaml
+  - configs/scenarios/grid4p/evening_rush.yaml
+  - configs/scenarios/grid4p/accident.yaml
+  - configs/scenarios/grid4p/construction.yaml
+  - configs/scenarios/grid4p/bad_weather.yaml
+check_seeds: 6
+rounds: 1
+workers: 10

@@ -1,0 +1,12 @@
+# Part 5 learning check: IPPO on one 4-phase intersection, higher demand (train seeds).
+name: single4p_ippo
+variant: ippo
+env:
+  scenarios: [configs/scenarios/single/single4p_high.yaml]
+ppo: {lr: 0.0003, minibatch: 1024, epochs: 4, ent_coef: 0.01, hidden: 64}
+iterations: 150
+episodes_per_iter: 8
+workers: 8
+seed: 0
+device: auto
+checkpoint_every: 10

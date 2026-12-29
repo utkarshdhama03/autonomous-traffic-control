@@ -1,0 +1,28 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.13.7"
+      - name: System libraries for libsumo (needed even headless)
+        run: sudo apt-get update && sudo apt-get install -y libx11-6 libxext6 libxrender1 libgl1 libglu1-mesa libxft2 libxcursor1 libxrandr2 libxi6 libfontconfig1 libgomp1 libatomic1 libexpat1
+      - name: Install (CPU torch from lockfile)
+        run: uv sync --frozen
+      - name: Lint
+        run: uv run ruff check . && uv run ruff format --check .
+      - name: Types
+        run: uv run mypy
+      - name: Tests
+        run: uv run pytest -q
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "26"
+      - name: Dashboard types and build
+        run: npm ci && npm run build
+        working-directory: web

@@ -1,0 +1,5 @@
+# Training scenario (train seeds only). Synthetic network; nothing copied from Greater Noida.
+name: train_irr40_normal
+network: {kind: irregular, rand_seed: 40, tls_layout: incoming, tls_join: true, rand_min_distance: 40, block_length: 160, turn_lanes: 1}
+demand:
+  rate_veh_per_hour: 3000

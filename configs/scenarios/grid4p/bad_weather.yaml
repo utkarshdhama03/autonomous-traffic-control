@@ -1,0 +1,8 @@
+# 4-phase grid (one turn lane) version of the M3 scenario.
+# Lower speeds, weaker acceleration and braking, longer reaction time.
+name: g4_bad_weather
+network: {kind: grid, rows: 4, cols: 4, block_length: 200, lanes: 2, turn_lanes: 1}
+demand:
+  rate_veh_per_hour: 4500
+events:
+  - {kind: weather, speed_factor: 0.8, decel_factor: 0.65, accel_factor: 0.8, extra_tau: 0.4}

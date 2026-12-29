@@ -1,0 +1,20 @@
+# Final comparison on test seeds 20000-20009, run once. Held-out 6x6 grid (36 signals).
+name: test_grid6x6
+scenarios:
+  - configs/scenarios/heldout/grid6x6_normal.yaml
+  - configs/scenarios/heldout/grid6x6_rush.yaml
+  - configs/scenarios/heldout/grid6x6_surge.yaml
+controllers:
+  - {name: fixed_time, params: {tuned: results/tuning_grid6x6/tuned.yaml}}
+  - {name: actuated, params: {tuned: results/tuning_grid6x6/tuned.yaml}}
+  - {name: max_pressure, params: {tuned: results/tuning_grid6x6/tuned.yaml}}
+  - {name: max_pressure_space, params: {tuned: results/tuning_grid6x6/tuned.yaml}}
+  - {name: ppo, label: ippo_s0, params: {checkpoint: results/policies/final_ippo.pt}}
+  - {name: ppo, label: mappo_s0, params: {checkpoint: results/policies/final_mappo.pt}}
+  - {name: ppo, label: gat_s0, params: {checkpoint: results/policies/final_gat.pt}}
+split: test
+n_seeds: 10
+seed_offset: 0
+reference: best:fixed_time,actuated,max_pressure,max_pressure_space
+sim: {emissions: true}
+workers: 10

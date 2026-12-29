@@ -1,0 +1,30 @@
+[
+  {
+    "device": "cpu",
+    "hidden": 64,
+    "samples": 50000,
+    "update_s": 2.549,
+    "torch_threads": 8
+  },
+  {
+    "device": "cpu",
+    "hidden": 128,
+    "samples": 50000,
+    "update_s": 5.065,
+    "torch_threads": 8
+  },
+  {
+    "device": "cuda",
+    "hidden": 64,
+    "samples": 50000,
+    "update_s": 1.124,
+    "torch_threads": 8
+  },
+  {
+    "device": "cuda",
+    "hidden": 128,
+    "samples": 50000,
+    "update_s": 1.152,
+    "torch_threads": 8
+  }
+]

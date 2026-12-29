@@ -1,0 +1,5 @@
+# Demand probe (not an evaluation scenario): uniform boundary-to-boundary demand.
+name: uniform_8000
+network: {kind: grid, rows: 4, cols: 4, block_length: 200, lanes: 2}
+demand:
+  rate_veh_per_hour: 8000

@@ -1,0 +1,9 @@
+split: validation
+seeds:
+- 10000
+objective: mean over scenarios of mean time in system (s)
+best:
+  fixed_time:
+    plans_dir: results/tuning_single
+    cycle_multiplier: 1.0
+wall_s: 6.7

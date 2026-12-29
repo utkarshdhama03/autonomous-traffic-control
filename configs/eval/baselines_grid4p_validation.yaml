@@ -1,0 +1,25 @@
+# Baselines on the 4-phase training grid (turn lanes), validation seeds 10100-10104 (reduced).
+# Tuned on validation seed 10000 (results/tuning_grid4p/tuned.yaml). Geometric all-red.
+name: baselines_grid4p_validation
+scenarios:
+  - configs/scenarios/grid4p/accident.yaml
+  - configs/scenarios/grid4p/bad_weather.yaml
+  - configs/scenarios/grid4p/construction.yaml
+  - configs/scenarios/grid4p/emergency.yaml
+  - configs/scenarios/grid4p/evening_rush.yaml
+  - configs/scenarios/grid4p/morning_rush.yaml
+  - configs/scenarios/grid4p/normal.yaml
+  - configs/scenarios/grid4p/public_event.yaml
+  - configs/scenarios/grid4p/surge.yaml
+  - configs/scenarios/grid4p_extra/stress.yaml
+controllers:
+  - {name: fixed_time, params: {tuned: results/tuning_grid4p/tuned.yaml}}
+  - {name: actuated, params: {tuned: results/tuning_grid4p/tuned.yaml}}
+  - {name: max_pressure, params: {tuned: results/tuning_grid4p/tuned.yaml}}
+  - {name: max_pressure_space, params: {tuned: results/tuning_grid4p/tuned.yaml}}
+split: validation
+n_seeds: 5
+seed_offset: 100
+reference: fixed_time
+sim: {emissions: true}
+workers: 10

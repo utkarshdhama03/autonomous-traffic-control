@@ -1,0 +1,46 @@
+{
+  "current": {
+    "trips": 1959,
+    "routed": 1959,
+    "failed": 0,
+    "duarouter_exit": 0,
+    "seed": 0,
+    "nodes": 172,
+    "edges": 240,
+    "roundabouts": 10,
+    "junction_types": {
+      "priority": 118,
+      "right_before_left": 14,
+      "dead_end": 40
+    },
+    "lefthand": true
+  },
+  "signalized": {
+    "trips": 1959,
+    "routed": 1959,
+    "failed": 0,
+    "duarouter_exit": 0,
+    "seed": 0,
+    "nodes": 136,
+    "edges": 198,
+    "roundabouts": 4,
+    "junction_types": {
+      "priority": 68,
+      "traffic_light": 15,
+      "right_before_left": 13,
+      "dead_end": 40
+    },
+    "lefthand": true,
+    "all_red_s": {
+      "joinedS_2999723370_2999723378_cluster_1026975615_1026975751_1026976226_2999723376_#1more": 7.0,
+      "786729925": 4.0,
+      "joinedS_787271663_9838794691_cluster_787271277_787271416_787271611_9838794696": 5.0,
+      "12894224257": 4.0,
+      "joinedS_1818121620_1818121630_cluster_787151191_787151232_787151278_787151302": 4.0,
+      "787151099": 4.0,
+      "12254459563": 3.0,
+      "12894245869": 3.0,
+      "12972319535": 3.0
+    }
+  }
+}

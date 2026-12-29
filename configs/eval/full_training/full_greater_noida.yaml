@@ -1,0 +1,27 @@
+# Optional full training (README): not run. New test seeds, never the ones of the final comparison.
+name: full_greater_noida
+scenarios:
+  - configs/scenarios/greater_noida/low_signalized.yaml
+  - configs/scenarios/greater_noida/normal_signalized.yaml
+  - configs/scenarios/greater_noida/high_signalized.yaml
+  - configs/scenarios/greater_noida/stress_signalized.yaml
+controllers:
+  - {name: fixed_time, params: {tuned: results/tuning_greater_noida/tuned.yaml}}
+  - {name: actuated, params: {tuned: results/tuning_greater_noida/tuned.yaml}}
+  - {name: max_pressure, params: {tuned: results/tuning_greater_noida/tuned.yaml}}
+  - {name: max_pressure_space, params: {tuned: results/tuning_greater_noida/tuned.yaml}}
+  - {name: ppo, label: ippo_s0, params: {checkpoint: runs/train/m5_ippo_s0/checkpoints/last.pt}}
+  - {name: ppo, label: ippo_s1, params: {checkpoint: runs/train/m5_ippo_s1/checkpoints/last.pt}}
+  - {name: ppo, label: ippo_s2, params: {checkpoint: runs/train/m5_ippo_s2/checkpoints/last.pt}}
+  - {name: ppo, label: mappo_s0, params: {checkpoint: runs/train/m5_mappo_s0/checkpoints/last.pt}}
+  - {name: ppo, label: mappo_s1, params: {checkpoint: runs/train/m5_mappo_s1/checkpoints/last.pt}}
+  - {name: ppo, label: mappo_s2, params: {checkpoint: runs/train/m5_mappo_s2/checkpoints/last.pt}}
+  - {name: ppo, label: gat_s0, params: {checkpoint: runs/train/m5_gat_s0/checkpoints/last.pt}}
+  - {name: ppo, label: gat_s1, params: {checkpoint: runs/train/m5_gat_s1/checkpoints/last.pt}}
+  - {name: ppo, label: gat_s2, params: {checkpoint: runs/train/m5_gat_s2/checkpoints/last.pt}}
+split: test
+n_seeds: 10
+seed_offset: 100   # 20100-20109; 20000-20009 are used up by the final comparison
+reference: best:fixed_time,actuated,max_pressure,max_pressure_space
+sim: {emissions: true, gridlock_requires_standstill: true}
+workers: 10

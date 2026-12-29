@@ -1,0 +1,6 @@
+# Trained models the dashboard offers. An entry appears only when its file exists.
+forecaster: results/policies/forecast_gru.pt
+policies:
+  ippo: {label: "AI: independent (IPPO)", checkpoint: results/policies/final_ippo.pt}
+  mappo: {label: "AI: team-trained (MAPPO)", checkpoint: results/policies/final_mappo.pt}
+  gat: {label: "AI: neighbour-aware (graph attention)", checkpoint: results/policies/final_gat.pt}

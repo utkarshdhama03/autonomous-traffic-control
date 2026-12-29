@@ -1,0 +1,18 @@
+# Which held-out network is usable? Untuned actuated control only, one train seed. irr46 locks up on
+# its own (short roads inside joined junctions), so the 6x6 grid is used (docs/DECISIONS.md).
+name: heldout_check_train
+scenarios:
+  - configs/scenarios/heldout/grid6x6_normal.yaml
+  - configs/scenarios/heldout/grid6x6_rush.yaml
+  - configs/scenarios/heldout/grid6x6_surge.yaml
+  - configs/scenarios/heldout/irr46_normal.yaml
+  - configs/scenarios/heldout/irr46_rush.yaml
+  - configs/scenarios/heldout/irr46_surge.yaml
+controllers:
+  - {name: actuated}
+split: train
+n_seeds: 1
+seed_offset: 4500
+reference: actuated
+sim: {emissions: true}
+workers: 3

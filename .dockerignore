@@ -1,0 +1,9 @@
+.git
+.venv
+cache
+runs
+**/node_modules
+**/__pycache__
+web/dist
+.*_cache
+.hypothesis

@@ -1,0 +1,25 @@
+# M3 baseline comparison on validation seeds 10100-10119. Tuning seeds: see
+# results/tuning/tuned.yaml (validation 10000+, disjoint from 10100+).
+name: baselines_validation
+scenarios:
+  - configs/scenarios/normal.yaml
+  - configs/scenarios/morning_rush.yaml
+  - configs/scenarios/evening_rush.yaml
+  - configs/scenarios/accident.yaml
+  - configs/scenarios/construction.yaml
+  - configs/scenarios/emergency.yaml
+  - configs/scenarios/bad_weather.yaml
+  - configs/scenarios/public_event.yaml
+  - configs/scenarios/surge.yaml
+controllers:
+  - {name: fixed_time, params: {tuned: results/tuning/tuned.yaml}}
+  - {name: actuated, params: {tuned: results/tuning/tuned.yaml}}
+  - {name: max_pressure, params: {tuned: results/tuning/tuned.yaml}}
+  - {name: max_pressure_space, params: {tuned: results/tuning/tuned.yaml}}
+split: validation
+n_seeds: 20
+seed_offset: 100
+reference: fixed_time
+sim: {emissions: true}
+workers: 10
+shield: {all_red_mode: fixed}  # committed results used a fixed 2 s all-red

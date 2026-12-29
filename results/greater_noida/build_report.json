@@ -1,0 +1,100 @@
+{
+  "junctions": {
+    "pari_chowk": {
+      "cluster": "J92",
+      "osm_type": "roundabout",
+      "arms": 6,
+      "distance_m": 0.0,
+      "signalize": true,
+      "sumo_junctions": [
+        "12254459563"
+      ]
+    },
+    "alpha_circle": {
+      "cluster": "J99",
+      "osm_type": "roundabout",
+      "arms": 6,
+      "distance_m": 0.0,
+      "signalize": true,
+      "sumo_junctions": [
+        "12894224257"
+      ]
+    },
+    "amritpuram_chowk": {
+      "cluster": "J128",
+      "osm_type": "roundabout",
+      "arms": 6,
+      "distance_m": 0.0,
+      "signalize": true,
+      "sumo_junctions": [
+        "12972319535"
+      ]
+    },
+    "lg_chowk": {
+      "cluster": "J154",
+      "osm_type": "roundabout",
+      "arms": 8,
+      "distance_m": 16.8,
+      "signalize": true,
+      "sumo_junctions": [
+        "786729925"
+      ]
+    },
+    "authority_chowk": {
+      "cluster": "J153",
+      "osm_type": "roundabout",
+      "arms": 8,
+      "distance_m": 2.2,
+      "signalize": true,
+      "sumo_junctions": [
+        "12894245869"
+      ]
+    },
+    "p3_circle": {
+      "cluster": "J61",
+      "osm_type": "roundabout",
+      "arms": 8,
+      "distance_m": 0.0,
+      "signalize": true,
+      "sumo_junctions": [
+        "787151099"
+      ]
+    },
+    "yamaha_cut": {
+      "cluster": "J195",
+      "osm_type": "unsignalised",
+      "arms": 10,
+      "distance_m": 22.6,
+      "signalize": true,
+      "sumo_junctions": [
+        "2999723370",
+        "2999723378",
+        "cluster_1026975615_1026975751_1026976226_2999723376_#1more"
+      ]
+    },
+    "surajpur_t": {
+      "cluster": "J190",
+      "osm_type": "unsignalised",
+      "arms": 15,
+      "distance_m": 0.0,
+      "signalize": true,
+      "sumo_junctions": [
+        "787271663",
+        "9838794691",
+        "cluster_787271277_787271416_787271611_9838794696"
+      ]
+    },
+    "gn_j04": {
+      "cluster": "J26",
+      "osm_type": "unsignalised",
+      "arms": 13,
+      "distance_m": 10.8,
+      "signalize": true,
+      "sumo_junctions": [
+        "1818121620",
+        "1818121630",
+        "cluster_787151191_787151232_787151278_787151302"
+      ]
+    }
+  }
+}

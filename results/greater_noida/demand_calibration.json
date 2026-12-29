@@ -1,0 +1,145 @@
+{
+  "calibration_location": "pari_alpha",
+  "target_veh_per_h": 3665.0,
+  "reached_within_tolerance": false,
+  "search": [
+    {
+      "rate_veh_per_hour": 1500.0,
+      "simulated_veh_per_h": 690.4
+    },
+    {
+      "rate_veh_per_hour": 2500.0,
+      "simulated_veh_per_h": 1140.0
+    },
+    {
+      "rate_veh_per_hour": 3500.0,
+      "simulated_veh_per_h": 1556.0
+    },
+    {
+      "rate_veh_per_hour": 4500.0,
+      "simulated_veh_per_h": 1356.4
+    },
+    {
+      "rate_veh_per_hour": 5500.0,
+      "simulated_veh_per_h": 1866.0
+    },
+    {
+      "rate_veh_per_hour": 7000.0,
+      "simulated_veh_per_h": 1200.4
+    }
+  ],
+  "base_rate_veh_per_hour": 3500.0,
+  "base_rate_rule": "first local maximum of the flow curve",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "signalized_controller": "fixed_time, 30 s greens (untuned), geometric all-red",
+  "levels": {
+    "low": 0.6,
+    "normal": 1.0,
+    "high": 1.5,
+    "stress": 2.0
+  },
+  "comparison": [
+    {
+      "location": "pari_alpha",
+      "version": "current",
+      "counted_veh_per_h": {
+        "morning_peak": 3598,
+        "evening_peak": 3732
+      },
+      "counted_pcu_per_h": {
+        "morning_peak": 3241,
+        "evening_peak": 3482
+      },
+      "simulated_veh_per_h": 1556.0,
+      "simulated_pcu_per_h": 1855.5,
+      "simulated_veh_per_h_by_seed": [
+        1585.2,
+        1605.6,
+        1477.2
+      ]
+    },
+    {
+      "location": "pari_alpha",
+      "version": "signalized",
+      "counted_veh_per_h": {
+        "morning_peak": 3598,
+        "evening_peak": 3732
+      },
+      "counted_pcu_per_h": {
+        "morning_peak": 3241,
+        "evening_peak": 3482
+      },
+      "simulated_veh_per_h": 1184.4,
+      "simulated_pcu_per_h": 1396.0,
+      "simulated_veh_per_h_by_seed": [
+        1177.2,
+        1176.0,
+        1200.0
+      ]
+    },
+    {
+      "location": "lg_chowk",
+      "version": "current",
+      "counted_veh_per_h": null,
+      "counted_pcu_per_h": {
+        "derived_peak": 6352
+      },
+      "simulated_veh_per_h": 1334.8,
+      "simulated_pcu_per_h": 1582.8,
+      "simulated_veh_per_h_by_seed": [
+        1378.8,
+        1353.6,
+        1272.0
+      ]
+    },
+    {
+      "location": "lg_chowk",
+      "version": "signalized",
+      "counted_veh_per_h": null,
+      "counted_pcu_per_h": {
+        "derived_peak": 6352
+      },
+      "simulated_veh_per_h": 1038.8,
+      "simulated_pcu_per_h": 1219.8,
+      "simulated_veh_per_h_by_seed": [
+        1004.4,
+        1068.0,
+        1044.0
+      ]
+    },
+    {
+      "location": "authority_chowk",
+      "version": "current",
+      "counted_veh_per_h": null,
+      "counted_pcu_per_h": {
+        "evening_peak": 5230
+      },
+      "simulated_veh_per_h": 293.2,
+      "simulated_pcu_per_h": 347.6,
+      "simulated_veh_per_h_by_seed": [
+        274.8,
+        309.6,
+        295.2
+      ]
+    },
+    {
+      "location": "authority_chowk",
+      "version": "signalized",
+      "counted_veh_per_h": null,
+      "counted_pcu_per_h": {
+        "evening_peak": 5230
+      },
+      "simulated_veh_per_h": 251.6,
+      "simulated_pcu_per_h": 299.0,
+      "simulated_veh_per_h_by_seed": [
+        236.4,
+        261.6,
+        256.8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+# Greater Noida held-out network (left-hand traffic). Map data (c) OpenStreetMap contributors, ODbL.
+# Extract: data/osm/greater_noida/raw_main_roads.osm (Overpass, main roads, bbox
+# 28.435,77.465,28.525,77.550, osm_base 2026-12-27T21:34:50Z). OSM tags NO traffic signals here.
+# Junction clusters: results/greater_noida/junction_candidates.csv (atcs osm-junctions).
+# confidence: confirmed = named/located by OSM and a cited source; unconfirmed = neutral id.
+# Signals today: "current" has no working signals. Source: a news report of October 2025 (reported
+# by the project author; outlet not given) said the signals at Yamaha Cut, Surajpur T-junction, Pari Chowk
+# and Honda Chowk had been out of order for months. OSM tags no signals in this area either.
+raw_osm: ../../data/osm/greater_noida/raw_main_roads.osm
+out_dir: data/networks/greater_noida
+typemap: greater_noida.typ.xml   # lane/speed defaults (assumption; OSM lacks lane tags)
+buffer_m: 300
+match_radius_m: 80
+# OSM way 63540337 ("L G Chowk") is a closed one-way ring without junction=roundabout.
+# LG Chowk is a roundabout (project author, from Wikimapia, near 28.4864, 77.4942).
+roundabout_fix_ways: [63540337]
+corridors:
+  # main corridor: Yamaha Cut -> Surajpur T -> LG Chowk -> Amritpuram -> Alpha Circle -> Pari Chowk -> P3 -> gn_j04
+  - - [28.52056, 77.46737]
+    - [28.51635, 77.47062]
+    - [28.50903, 77.47490]
+    - [28.50044, 77.48455]
+    - [28.49624, 77.48746]
+    - [28.48650, 77.49430]
+    - [28.47863, 77.50052]
+    - [28.47588, 77.50269]
+    - [28.46834, 77.50866]
+    - [28.46526, 77.51129]
+    - [28.45812, 77.52053]
+    - [28.44680, 77.52940]
+    - [28.44050, 77.53743]
+  # branch: Amritpuram Chowk -> Authority Chowk (tertiary road, OSM way 63217197 ends at Amritpuram)
+  - - [28.47863, 77.50052]
+    - [28.48610, 77.50680]
+junctions:
+  - {name: pari_chowk, label: Pari Chowk, latlon: [28.46526, 77.51129], signalize: true,
+     confidence: confirmed, source: "OSM roundabout ways named 'Pari Chowk' (e.g. way 63223327)"}
+  - {name: alpha_circle, label: Alpha Circle, latlon: [28.46834, 77.50866], signalize: true,
+     confidence: confirmed,
+     source: "project author: road order LG Chowk, Amritpuram Chowk, Alpha Circle, Pari Chowk (verified in OSM); OSM node 7041732180 names this roundabout 'Maharshi Dayanand Chowk'"}
+  - {name: amritpuram_chowk, label: Amritpuram Chowk, latlon: [28.47863, 77.50052], signalize: true,
+     confidence: confirmed, source: "OSM roundabout named 'Amritpuram Chowk' (way 63217201)"}
+  - {name: lg_chowk, label: LG Chowk, latlon: [28.48640, 77.49420], signalize: true,
+     confidence: confirmed,
+     source: "project author (Wikimapia): roundabout near 28.4864, 77.4942; OSM way 63540337 'L G Chowk' is a closed one-way ring missing the roundabout tag"}
+  - {name: authority_chowk, label: Authority Chowk, latlon: [28.48610, 77.50680], signalize: true,
+     confidence: confirmed,
+     source: "project author (ijarset.com, May 2018): 4-arm rotary near the Authority water tank; OSM tertiary roundabout ways 63217218/753900890/753900891/753900898 next to water tower way 351806020"}
+  - {name: p3_circle, label: P3 Circle, latlon: [28.45812, 77.52053], signalize: true,
+     confidence: confirmed, source: "OSM roundabout named 'P 3 Circle'"}
+  - {name: yamaha_cut, label: Yamaha Cut, latlon: [28.52040, 77.46720], signalize: true,
+     confidence: confirmed,
+     source: "project author (business listing near 28.5204, 77.4672); OSM: median opening/crossing on Dadri Road (ways 1221468867-9, 88405548)"}
+  - {name: surajpur_t, label: Surajpur T-junction, latlon: [28.51635, 77.47062], signalize: true,
+     confidence: confirmed,
+     source: "project author: where the Noida-Dadri road meets the Surajpur-Kasna road; OSM: corridor road meets 'Dadri Road' (ways 63622986, 63623045, 1221468869) with slip roads"}
+  - {name: gn_j04, label: "gn_j04 (name unconfirmed)", latlon: [28.44680, 77.52940],
+     signalize: true, confidence: unconfirmed,
+     source: "junction 0.6 km from the OSM 'Honda' factory way 170619138; position kept per project author, not confirmed"}

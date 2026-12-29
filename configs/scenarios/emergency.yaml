@@ -1,0 +1,7 @@
+# Normal demand (4500 veh/h) plus about 20 emergency vehicles per hour.
+name: emergency
+network: {kind: grid, rows: 4, cols: 4, block_length: 200, lanes: 2}
+demand:
+  rate_veh_per_hour: 4500
+events:
+  - {kind: emergency, per_hour: 20}

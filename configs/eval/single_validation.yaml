@@ -1,0 +1,18 @@
+# M4: learned policy vs random and fixed-time on one intersection, validation seeds 10100-10119.
+name: single_validation
+scenarios: [configs/scenarios/single/single_normal.yaml]
+controllers:
+  - {name: fixed_time, label: fixed_time, params: {tuned: results/tuning_single/tuned.yaml}}
+  - {name: fixed_time, label: fixed_time_untuned30, params: {default_green: 30}}
+  - {name: random}
+  - {name: actuated, params: {tuned: results/tuning_single/tuned.yaml}}
+  - {name: max_pressure, params: {tuned: results/tuning_single/tuned.yaml}}
+  - {name: max_pressure_space, params: {tuned: results/tuning_single/tuned.yaml}}
+  - {name: ppo, label: ippo, params: {checkpoint: results/policies/single_ippo.pt}}
+split: validation
+n_seeds: 20
+seed_offset: 100
+reference: fixed_time
+sim: {emissions: true}
+workers: 10
+shield: {all_red_mode: fixed}  # committed results used a fixed 2 s all-red

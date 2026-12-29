@@ -1,0 +1,225 @@
+eval:
+  name: test_grid6x6
+  scenarios:
+  - configs/scenarios/heldout/grid6x6_normal.yaml
+  - configs/scenarios/heldout/grid6x6_rush.yaml
+  - configs/scenarios/heldout/grid6x6_surge.yaml
+  controllers:
+  - name: fixed_time
+    label: null
+    params:
+      tuned: results/tuning_grid6x6/tuned.yaml
+  - name: actuated
+    label: null
+    params:
+      tuned: results/tuning_grid6x6/tuned.yaml
+  - name: max_pressure
+    label: null
+    params:
+      tuned: results/tuning_grid6x6/tuned.yaml
+  - name: max_pressure_space
+    label: null
+    params:
+      tuned: results/tuning_grid6x6/tuned.yaml
+  - name: ppo
+    label: ippo_s0
+    params:
+      checkpoint: results/policies/final_ippo.pt
+  - name: ppo
+    label: mappo_s0
+    params:
+      checkpoint: results/policies/final_mappo.pt
+  - name: ppo
+    label: gat_s0
+    params:
+      checkpoint: results/policies/final_gat.pt
+  split: test
+  n_seeds: 10
+  seed_offset: 0
+  reference: best:fixed_time,actuated,max_pressure,max_pressure_space
+  sim:
+    step_length: 1.0
+    decision_interval: 5.0
+    end_cap: 7200.0
+    gridlock_window: 300.0
+    gridlock_requires_standstill: false
+    detector_range: 100.0
+    emissions: true
+    emergency_priority: true
+    lateral_resolution: null
+  shield:
+    yellow: 3.0
+    all_red: 2.0
+    all_red_mode: geometric
+    min_green: 10.0
+    max_green: 60.0
+  workers: 10
+scenarios:
+  configs/scenarios/heldout/grid6x6_normal.yaml:
+    name: heldout_grid6x6_normal
+    network:
+      kind: grid
+      rows: 6
+      cols: 6
+      block_length: 200.0
+      lanes: 2
+      lefthand: false
+      speed: 13.89
+      tls_layout: opposites
+      attach_roads: true
+      turn_lanes: 1
+      tls_join: false
+      rand_iterations: 40
+      rand_seed: 0
+      rand_min_distance: null
+      path: null
+    demand:
+      rate_veh_per_hour: 6750.0
+      duration: 3600.0
+      profile:
+      - - 0.0
+        - 1.0
+      - - 3600.0
+        - 1.0
+      od_windows:
+      - start: 0.0
+        end: 3600.0
+        origin:
+          N: 1.0
+          S: 1.0
+          E: 1.0
+          W: 1.0
+        destination:
+          N: 1.0
+          S: 1.0
+          E: 1.0
+          W: 1.0
+        zone_share: 0.0
+      vehicle_mix:
+        car: 0.78
+        motorcycle: 0.1
+        bus: 0.04
+        truck: 0.08
+      terminal_weight: uniform
+      terminal_type_weights: {}
+      zone_center:
+      - 0.5
+      - 1.0
+      zone_radius: 350.0
+    events: []
+  configs/scenarios/heldout/grid6x6_rush.yaml:
+    name: heldout_grid6x6_rush
+    network:
+      kind: grid
+      rows: 6
+      cols: 6
+      block_length: 200.0
+      lanes: 2
+      lefthand: false
+      speed: 13.89
+      tls_layout: opposites
+      attach_roads: true
+      turn_lanes: 1
+      tls_join: false
+      rand_iterations: 40
+      rand_seed: 0
+      rand_min_distance: null
+      path: null
+    demand:
+      rate_veh_per_hour: 6750.0
+      duration: 3600.0
+      profile:
+      - - 0.0
+        - 0.7
+      - - 1200.0
+        - 1.6
+      - - 2400.0
+        - 1.6
+      - - 3600.0
+        - 0.9
+      od_windows:
+      - start: 0.0
+        end: 3600.0
+        origin:
+          W: 3.0
+          N: 1.0
+          S: 1.0
+          E: 0.5
+        destination:
+          E: 3.0
+          N: 1.0
+          S: 1.0
+          W: 0.5
+        zone_share: 0.0
+      vehicle_mix:
+        car: 0.78
+        motorcycle: 0.1
+        bus: 0.04
+        truck: 0.08
+      terminal_weight: uniform
+      terminal_type_weights: {}
+      zone_center:
+      - 0.5
+      - 1.0
+      zone_radius: 350.0
+    events: []
+  configs/scenarios/heldout/grid6x6_surge.yaml:
+    name: heldout_grid6x6_surge
+    network:
+      kind: grid
+      rows: 6
+      cols: 6
+      block_length: 200.0
+      lanes: 2
+      lefthand: false
+      speed: 13.89
+      tls_layout: opposites
+      attach_roads: true
+      turn_lanes: 1
+      tls_join: false
+      rand_iterations: 40
+      rand_seed: 0
+      rand_min_distance: null
+      path: null
+    demand:
+      rate_veh_per_hour: 6750.0
+      duration: 3600.0
+      profile:
+      - - 0.0
+        - 1.0
+      - - 1499.0
+        - 1.0
+      - - 1500.0
+        - 2.0
+      - - 2100.0
+        - 2.0
+      - - 2101.0
+        - 1.0
+      - - 3600.0
+        - 1.0
+      od_windows:
+      - start: 0.0
+        end: 3600.0
+        origin:
+          N: 1.0
+          S: 1.0
+          E: 1.0
+          W: 1.0
+        destination:
+          N: 1.0
+          S: 1.0
+          E: 1.0
+          W: 1.0
+        zone_share: 0.0
+      vehicle_mix:
+        car: 0.78
+        motorcycle: 0.1
+        bus: 0.04
+        truck: 0.08
+      terminal_weight: uniform
+      terminal_type_weights: {}
+      zone_center:
+      - 0.5
+      - 1.0
+      zone_radius: 350.0
+    events: []

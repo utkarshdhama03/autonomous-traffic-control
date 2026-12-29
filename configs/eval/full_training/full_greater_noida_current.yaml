@@ -1,0 +1,15 @@
+# Optional full training (README): not run. New test seeds, never the ones of the final comparison.
+name: full_greater_noida_current
+scenarios:
+  - configs/scenarios/greater_noida/low_current.yaml
+  - configs/scenarios/greater_noida/normal_current.yaml
+  - configs/scenarios/greater_noida/high_current.yaml
+  - configs/scenarios/greater_noida/stress_current.yaml
+controllers:
+  - {name: actuated, label: no_signals}
+split: test
+n_seeds: 10
+seed_offset: 100   # 20100-20109; 20000-20009 are used up by the final comparison
+reference: no_signals
+sim: {emissions: true, gridlock_requires_standstill: true}
+workers: 10

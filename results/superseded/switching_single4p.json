@@ -1,0 +1,602 @@
+{
+  "scenario": "configs/scenarios/single/single4p_high.yaml",
+  "seeds": [
+    10100,
+    10101,
+    10102,
+    10103,
+    10104
+  ],
+  "summary": {
+    "fixed_time": {
+      "mean_time_in_system": 68.844,
+      "switches_per_hour": 159.891,
+      "mean_green_s": 38.829,
+      "no_green_share": 0.132,
+      "params": {
+        "plans_dir": "results/tuning_single4p",
+        "cycle_multiplier": 0.5
+      },
+      "green_share_by_phase": {
+        "0": 0.288,
+        "1": 0.213,
+        "2": 0.289,
+        "3": 0.21
+      },
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ]
+    },
+    "actuated": {
+      "mean_time_in_system": 48.872,
+      "switches_per_hour": 164.969,
+      "mean_green_s": 15.73,
+      "no_green_share": 0.275,
+      "params": {
+        "max_out": 45,
+        "gap_vehicles": 0
+      },
+      "green_share_by_phase": {
+        "0": 0.5,
+        "2": 0.5
+      },
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ]
+    },
+    "max_pressure": {
+      "mean_time_in_system": 50.09,
+      "switches_per_hour": 201.43,
+      "mean_green_s": 11.826,
+      "no_green_share": 0.336,
+      "params": {
+        "margin": 2
+      },
+      "green_share_by_phase": {
+        "0": 0.505,
+        "2": 0.495
+      },
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ]
+    },
+    "max_pressure_prefix": {
+      "mean_time_in_system": 96.949,
+      "switches_per_hour": 202.571,
+      "mean_green_s": 21.903,
+      "no_green_share": 0.214,
+      "params": {
+        "margin": 0,
+        "downstream": "first_stretch"
+      },
+      "green_share_by_phase": {
+        "0": 0.27,
+        "1": 0.283,
+        "2": 0.247,
+        "3": 0.201
+      },
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ]
+    }
+  },
+  "runs": [
+    {
+      "controller": "fixed_time",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10100,
+      "mean_time_in_system": 66.08906140788817,
+      "gridlock": false,
+      "sim_s": 3670.0,
+      "switches": 163,
+      "switches_per_hour": 159.8910081743869,
+      "mean_green_s": 38.829268292682926,
+      "no_green_share": 0.13242506811989102,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.288,
+        "1": 0.213,
+        "2": 0.289,
+        "3": 0.21
+      }
+    },
+    {
+      "controller": "fixed_time",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10101,
+      "mean_time_in_system": 71.3068675889328,
+      "gridlock": false,
+      "sim_s": 3669.0,
+      "switches": 163,
+      "switches_per_hour": 159.9345870809485,
+      "mean_green_s": 38.81707317073171,
+      "no_green_share": 0.13246116107931316,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.288,
+        "1": 0.213,
+        "2": 0.289,
+        "3": 0.209
+      }
+    },
+    {
+      "controller": "fixed_time",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10102,
+      "mean_time_in_system": 70.62797330696985,
+      "gridlock": false,
+      "sim_s": 3670.0,
+      "switches": 163,
+      "switches_per_hour": 159.8910081743869,
+      "mean_green_s": 38.829268292682926,
+      "no_green_share": 0.13242506811989102,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.288,
+        "1": 0.213,
+        "2": 0.289,
+        "3": 0.21
+      }
+    },
+    {
+      "controller": "fixed_time",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10103,
+      "mean_time_in_system": 69.4330304518664,
+      "gridlock": false,
+      "sim_s": 3668.0,
+      "switches": 163,
+      "switches_per_hour": 159.9781897491821,
+      "mean_green_s": 38.80487804878049,
+      "no_green_share": 0.13249727371864775,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.288,
+        "1": 0.213,
+        "2": 0.29,
+        "3": 0.209
+      }
+    },
+    {
+      "controller": "fixed_time",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10104,
+      "mean_time_in_system": 66.76310432569974,
+      "gridlock": false,
+      "sim_s": 3673.0,
+      "switches": 163,
+      "switches_per_hour": 159.76041383065615,
+      "mean_green_s": 38.86585365853659,
+      "no_green_share": 0.13231690716035938,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.288,
+        "1": 0.213,
+        "2": 0.289,
+        "3": 0.21
+      }
+    },
+    {
+      "controller": "actuated",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10100,
+      "mean_time_in_system": 50.09355466799801,
+      "gridlock": false,
+      "sim_s": 3665.0,
+      "switches": 169,
+      "switches_per_hour": 166.00272851296043,
+      "mean_green_s": 15.594117647058823,
+      "no_green_share": 0.2766712141882674,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.515,
+        "2": 0.485
+      }
+    },
+    {
+      "controller": "actuated",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10101,
+      "mean_time_in_system": 48.65271739130435,
+      "gridlock": false,
+      "sim_s": 3648.0,
+      "switches": 168,
+      "switches_per_hour": 165.78947368421052,
+      "mean_green_s": 15.621301775147929,
+      "no_green_share": 0.27631578947368424,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.507,
+        "2": 0.493
+      }
+    },
+    {
+      "controller": "actuated",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10102,
+      "mean_time_in_system": 47.8934206623826,
+      "gridlock": false,
+      "sim_s": 3661.0,
+      "switches": 169,
+      "switches_per_hour": 166.1841027041792,
+      "mean_green_s": 15.570588235294117,
+      "no_green_share": 0.2769735045069653,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.486,
+        "2": 0.514
+      }
+    },
+    {
+      "controller": "actuated",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10103,
+      "mean_time_in_system": 50.97527013752456,
+      "gridlock": false,
+      "sim_s": 3645.0,
+      "switches": 165,
+      "switches_per_hour": 162.96296296296296,
+      "mean_green_s": 15.993975903614459,
+      "no_green_share": 0.2716049382716049,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.493,
+        "2": 0.507
+      }
+    },
+    {
+      "controller": "actuated",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10104,
+      "mean_time_in_system": 46.74681933842239,
+      "gridlock": false,
+      "sim_s": 3646.0,
+      "switches": 166,
+      "switches_per_hour": 163.90565002742733,
+      "mean_green_s": 15.868263473053892,
+      "no_green_share": 0.27317608337904553,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.501,
+        "2": 0.499
+      }
+    },
+    {
+      "controller": "max_pressure",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10100,
+      "mean_time_in_system": 50.883869196205694,
+      "gridlock": false,
+      "sim_s": 3707.0,
+      "switches": 200,
+      "switches_per_hour": 194.2271378473159,
+      "mean_green_s": 12.472636815920398,
+      "no_green_share": 0.32371189641219317,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.517,
+        "2": 0.483
+      }
+    },
+    {
+      "controller": "max_pressure",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10101,
+      "mean_time_in_system": 49.59787549407115,
+      "gridlock": false,
+      "sim_s": 3703.0,
+      "switches": 203,
+      "switches_per_hour": 197.35349716446126,
+      "mean_green_s": 12.181372549019608,
+      "no_green_share": 0.32892249527410206,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.513,
+        "2": 0.487
+      }
+    },
+    {
+      "controller": "max_pressure",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10102,
+      "mean_time_in_system": 51.08916955017301,
+      "gridlock": false,
+      "sim_s": 3651.0,
+      "switches": 205,
+      "switches_per_hour": 202.13640098603122,
+      "mean_green_s": 11.75242718446602,
+      "no_green_share": 0.3368940016433854,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.499,
+        "2": 0.501
+      }
+    },
+    {
+      "controller": "max_pressure",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10103,
+      "mean_time_in_system": 51.090201375245584,
+      "gridlock": false,
+      "sim_s": 3646.0,
+      "switches": 210,
+      "switches_per_hour": 207.35052111903454,
+      "mean_green_s": 11.308056872037914,
+      "no_green_share": 0.3455842018650576,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.494,
+        "2": 0.506
+      }
+    },
+    {
+      "controller": "max_pressure",
+      "params": {
+        "tuned": "results/tuning_single4p/tuned.yaml"
+      },
+      "seed": 10104,
+      "mean_time_in_system": 47.788040712468195,
+      "gridlock": false,
+      "sim_s": 3651.0,
+      "switches": 209,
+      "switches_per_hour": 206.08052588331964,
+      "mean_green_s": 11.414285714285715,
+      "no_green_share": 0.34346754313886607,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.504,
+        "2": 0.496
+      }
+    },
+    {
+      "controller": "max_pressure_prefix",
+      "params": {
+        "margin": 0,
+        "downstream": "first_stretch"
+      },
+      "seed": 10100,
+      "mean_time_in_system": 92.97623065401898,
+      "gridlock": false,
+      "sim_s": 3706.0,
+      "switches": 206,
+      "switches_per_hour": 200.10793308148948,
+      "mean_green_s": 21.70149253731343,
+      "no_green_share": 0.21532649757150565,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.265,
+        "1": 0.299,
+        "2": 0.247,
+        "3": 0.189
+      }
+    },
+    {
+      "controller": "max_pressure_prefix",
+      "params": {
+        "margin": 0,
+        "downstream": "first_stretch"
+      },
+      "seed": 10101,
+      "mean_time_in_system": 103.87999011857708,
+      "gridlock": false,
+      "sim_s": 3701.0,
+      "switches": 210,
+      "switches_per_hour": 204.26911645501215,
+      "mean_green_s": 23.188976377952756,
+      "no_green_share": 0.20426911645501217,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.272,
+        "1": 0.283,
+        "2": 0.25,
+        "3": 0.195
+      }
+    },
+    {
+      "controller": "max_pressure_prefix",
+      "params": {
+        "margin": 0,
+        "downstream": "first_stretch"
+      },
+      "seed": 10102,
+      "mean_time_in_system": 94.49154226396442,
+      "gridlock": false,
+      "sim_s": 3720.0,
+      "switches": 212,
+      "switches_per_hour": 205.16129032258064,
+      "mean_green_s": 20.805755395683452,
+      "no_green_share": 0.22258064516129034,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.274,
+        "1": 0.292,
+        "2": 0.249,
+        "3": 0.185
+      }
+    },
+    {
+      "controller": "max_pressure_prefix",
+      "params": {
+        "margin": 0,
+        "downstream": "first_stretch"
+      },
+      "seed": 10103,
+      "mean_time_in_system": 113.31908153241652,
+      "gridlock": false,
+      "sim_s": 3739.0,
+      "switches": 211,
+      "switches_per_hour": 203.155924043862,
+      "mean_green_s": 23.488188976377952,
+      "no_green_share": 0.20219309975929392,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.265,
+        "1": 0.29,
+        "2": 0.239,
+        "3": 0.206
+      }
+    },
+    {
+      "controller": "max_pressure_prefix",
+      "params": {
+        "margin": 0,
+        "downstream": "first_stretch"
+      },
+      "seed": 10104,
+      "mean_time_in_system": 80.07862595419847,
+      "gridlock": false,
+      "sim_s": 3759.0,
+      "switches": 209,
+      "switches_per_hour": 200.15961691939344,
+      "mean_green_s": 20.32867132867133,
+      "no_green_share": 0.2266560255387071,
+      "phases": [
+        "GGGgrrrrGGGgrrrr",
+        "rrrGrrrrrrrGrrrr",
+        "rrrrGGGgrrrrGGGg",
+        "rrrrrrrGrrrrrrrG"
+      ],
+      "green_share_by_phase": {
+        "0": 0.275,
+        "1": 0.25,
+        "2": 0.248,
+        "3": 0.228
+      }
+    }
+  ]
+}

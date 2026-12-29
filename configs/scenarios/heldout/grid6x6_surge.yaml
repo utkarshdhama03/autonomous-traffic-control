@@ -1,0 +1,6 @@
+# Held out: never train on it. Larger grid, 36 signals, 4 phases; demand doubles for ten minutes.
+name: heldout_grid6x6_surge
+network: {kind: grid, rows: 6, cols: 6, block_length: 200, lanes: 2, turn_lanes: 1}
+demand:
+  rate_veh_per_hour: 6750
+  profile: [[0, 1.0], [1499, 1.0], [1500, 2.0], [2100, 2.0], [2101, 1.0], [3600, 1.0]]

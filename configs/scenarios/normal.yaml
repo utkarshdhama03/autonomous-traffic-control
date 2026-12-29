@@ -1,0 +1,4 @@
+name: normal
+network: {kind: grid, rows: 4, cols: 4, block_length: 200, lanes: 2}
+demand:
+  rate_veh_per_hour: 4500

@@ -1,0 +1,10 @@
+# Trainer check on a toy problem with a known best policy (return 1.0 per agent-step).
+name: toy_ippo
+toy: {n_agents: 4, length: 20}
+ppo: {lr: 0.001, minibatch: 256, epochs: 4, ent_coef: 0.01, hidden: 64}
+iterations: 40
+episodes_per_iter: 4
+workers: 2
+seed: 0
+device: cpu
+checkpoint_every: 10

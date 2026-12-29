@@ -1,0 +1,30 @@
+{
+  "git_sha": "47740ef6306881bd7b48a3b905e59ea9ee9fa573",
+  "git_dirty": true,
+  "created_utc": "20261228T090115Z",
+  "python": "3.13.6",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "eclipse-sumo": "1.29.0",
+    "libsumo": "1.29.0",
+    "traci": "1.29.0",
+    "sumolib": "1.29.0",
+    "torch": "2.16.0+cu135",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "pyarrow": "23.0.1",
+    "pydantic": "2.14.4",
+    "pettingzoo": "1.28.0",
+    "gymnasium": "1.4.0"
+  },
+  "split": "validation",
+  "seeds": [
+    10100,
+    10101,
+    10102,
+    10103,
+    10104
+  ],
+  "test_split_used": false,
+  "wall_s": 1814.1
+}

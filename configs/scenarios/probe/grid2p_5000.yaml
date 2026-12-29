@@ -1,0 +1,5 @@
+# Gridlock check: 4x4 grid with 2 green phases per junction, uniform demand 5000 veh/h.
+name: grid2p_5000
+network: {kind: grid, rows: 4, cols: 4, block_length: 200, lanes: 2, turn_lanes: 0}
+demand:
+  rate_veh_per_hour: 5000

@@ -1,0 +1,29 @@
+[
+  {
+    "workers": 1,
+    "episodes": 2,
+    "total_steps": 7710,
+    "wall_s": 6.46,
+    "aggregate_steps_per_s": 1193.1,
+    "per_worker_steps_per_s": 1193.1,
+    "mean_episode_wall_s": 2.37
+  },
+  {
+    "workers": 2,
+    "episodes": 4,
+    "total_steps": 15364,
+    "wall_s": 8.31,
+    "aggregate_steps_per_s": 1849.3,
+    "per_worker_steps_per_s": 924.7,
+    "mean_episode_wall_s": 3.11
+  },
+  {
+    "workers": 4,
+    "episodes": 8,
+    "total_steps": 30746,
+    "wall_s": 8.73,
+    "aggregate_steps_per_s": 3522.9,
+    "per_worker_steps_per_s": 880.7,
+    "mean_episode_wall_s": 3.46
+  }
+]

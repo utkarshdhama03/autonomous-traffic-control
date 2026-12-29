@@ -1,0 +1,385 @@
+{
+  "git_sha": "2a245becd62b09b45e032fa61812aa4c07f14767",
+  "git_dirty": false,
+  "seeds": [
+    10200,
+    10201,
+    10202,
+    10203,
+    10204
+  ],
+  "verdict": {
+    "high": {
+      "too_heavy": false,
+      "factor": 1.5,
+      "comparable": null
+    },
+    "surge": {
+      "too_heavy": false,
+      "factor": 2.0,
+      "comparable": null
+    }
+  },
+  "rows": [
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "actuated",
+      "seed": 10201,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 533.661023489933
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "actuated",
+      "seed": 10200,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 515.1395862297252
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "actuated",
+      "seed": 10204,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 518.8000163291965
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "actuated",
+      "seed": 10202,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 528.6924121093749
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "actuated",
+      "seed": 10203,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 594.3509756097561
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "fixed_time",
+      "seed": 10201,
+      "gridlock": true,
+      "n_unfinished": 7,
+      "mean_time_in_system": 903.2432382550336
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "fixed_time",
+      "seed": 10204,
+      "gridlock": true,
+      "n_unfinished": 12,
+      "mean_time_in_system": 887.2526616590463
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "fixed_time",
+      "seed": 10202,
+      "gridlock": true,
+      "n_unfinished": 10,
+      "mean_time_in_system": 907.5071907552083
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "fixed_time",
+      "seed": 10200,
+      "gridlock": true,
+      "n_unfinished": 12,
+      "mean_time_in_system": 973.1280006620324
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "fixed_time",
+      "seed": 10203,
+      "gridlock": true,
+      "n_unfinished": 30,
+      "mean_time_in_system": 1071.978346883469
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "max_pressure",
+      "seed": 10201,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 601.344244966443
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "max_pressure",
+      "seed": 10200,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 689.9611684872558
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "max_pressure",
+      "seed": 10202,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 651.1627897135417
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "max_pressure",
+      "seed": 10203,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 735.9312601626017
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "max_pressure",
+      "seed": 10204,
+      "gridlock": true,
+      "n_unfinished": 24,
+      "mean_time_in_system": 1083.6412965382103
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "max_pressure_space",
+      "seed": 10201,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 786.0690771812081
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "max_pressure_space",
+      "seed": 10200,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 790.398109897385
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "max_pressure_space",
+      "seed": 10204,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 717.8810091443501
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "max_pressure_space",
+      "seed": 10203,
+      "gridlock": true,
+      "n_unfinished": 1,
+      "mean_time_in_system": 926.7371544715447
+    },
+    {
+      "level": "high",
+      "factor": 1.5,
+      "controller": "max_pressure_space",
+      "seed": 10202,
+      "gridlock": true,
+      "n_unfinished": 79,
+      "mean_time_in_system": 1090.7028287760415
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "fixed_time",
+      "seed": 10200,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 751.6266251039069
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "fixed_time",
+      "seed": 10202,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 748.1275506683916
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "fixed_time",
+      "seed": 10201,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 811.7699577345732
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "fixed_time",
+      "seed": 10203,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 793.3312065972223
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "fixed_time",
+      "seed": 10204,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 769.4611888111888
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "actuated",
+      "seed": 10200,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 491.9279551122194
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "actuated",
+      "seed": 10201,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 514.8316652578189
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "actuated",
+      "seed": 10202,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 495.5967184131091
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "actuated",
+      "seed": 10204,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 499.5000874125874
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "actuated",
+      "seed": 10203,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 528.2226996527778
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "max_pressure",
+      "seed": 10200,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 544.8252950955944
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "max_pressure",
+      "seed": 10201,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 564.8308199492814
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "max_pressure",
+      "seed": 10202,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 550.3522164726176
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "max_pressure",
+      "seed": 10203,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 658.0273871527778
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "max_pressure",
+      "seed": 10204,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 545.0193181818181
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "max_pressure_space",
+      "seed": 10200,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 563.0052618453866
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "max_pressure_space",
+      "seed": 10202,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 573.8998663216904
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "max_pressure_space",
+      "seed": 10201,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 609.9926965342349
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "max_pressure_space",
+      "seed": 10204,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 555.8195804195803
+    },
+    {
+      "level": "surge",
+      "factor": 2.0,
+      "controller": "max_pressure_space",
+      "seed": 10203,
+      "gridlock": false,
+      "n_unfinished": 0,
+      "mean_time_in_system": 598.4496961805556
+    }
+  ]
+}

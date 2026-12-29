@@ -1,0 +1,5 @@
+# One signalised intersection with a turn lane per approach (4 green phases), higher demand.
+name: single4p_high
+network: {kind: grid, rows: 1, cols: 1, block_length: 200, lanes: 2, turn_lanes: 1}
+demand:
+  rate_veh_per_hour: 2000

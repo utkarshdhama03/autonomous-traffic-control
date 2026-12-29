@@ -1,0 +1,21 @@
+# Where does gridlock start? Train seeds only (scenario design, not controller evaluation).
+# fixed_time here is untuned (30 s greens): no Webster plans exist for probe scenarios.
+name: demand_sweep_train
+scenarios:
+  - configs/scenarios/probe/uniform_4500.yaml
+  - configs/scenarios/probe/uniform_6000.yaml
+  - configs/scenarios/probe/uniform_8000.yaml
+  - configs/scenarios/probe/uniform_10000.yaml
+  - configs/scenarios/probe/uniform_noattach_4500.yaml
+  - configs/scenarios/probe/uniform_noattach_6000.yaml
+controllers:
+  - {name: fixed_time, label: fixed_time_untuned30, params: {default_green: 30}}
+  - {name: actuated, params: {tuned: results/tuning/tuned.yaml}}
+  - {name: max_pressure, params: {tuned: results/tuning/tuned.yaml}}
+split: train
+n_seeds: 3
+seed_offset: 0
+reference: fixed_time_untuned30
+sim: {emissions: false}
+workers: 10
+shield: {all_red_mode: fixed}  # committed results used a fixed 2 s all-red

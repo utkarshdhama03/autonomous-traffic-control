@@ -1,0 +1,11 @@
+# Value-normalisation check on the toy problem (same seed and settings as toy_ippo.yaml).
+name: vncheck_toy_mappo_vn
+variant: mappo
+toy: {n_agents: 4, length: 20}
+ppo: {lr: 0.001, minibatch: 256, epochs: 4, ent_coef: 0.01, hidden: 64, value_norm: true}
+iterations: 40
+episodes_per_iter: 4
+workers: 2
+seed: 0
+device: cpu
+checkpoint_every: 10

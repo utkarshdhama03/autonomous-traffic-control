@@ -1,0 +1,29 @@
+# M5: ippo, same settings as the pilot. The pilot run is training seed 0; the others are started with
+# atcs train configs/train/m5_ippo.yaml --seed 1 --name m5_ippo_s1   (and 2)
+name: m5_ippo
+variant: ippo
+env:
+  horizon: 3600   # truncate at the end of the demand hour (value bootstrapped)
+  scenarios:
+    - configs/scenarios/train/grid2p_normal.yaml
+    - configs/scenarios/train/grid2p_rush.yaml
+    - configs/scenarios/train/grid2p_surge.yaml
+    - configs/scenarios/train/grid4p_normal.yaml
+    - configs/scenarios/train/grid4p_rush.yaml
+    - configs/scenarios/train/grid4p_surge.yaml
+    - configs/scenarios/train/irr40_normal.yaml
+    - configs/scenarios/train/irr40_rush.yaml
+    - configs/scenarios/train/irr40_surge.yaml
+    - configs/scenarios/train/irr43lh_normal.yaml
+    - configs/scenarios/train/irr43lh_rush.yaml
+    - configs/scenarios/train/irr43lh_surge.yaml
+    - configs/scenarios/train/irr45lh_normal.yaml
+    - configs/scenarios/train/irr45lh_rush.yaml
+    - configs/scenarios/train/irr45lh_surge.yaml
+ppo: {lr: 0.0003, minibatch: 4096, epochs: 4, ent_coef: 0.01, hidden: 64, value_norm: true}
+iterations: 60
+episodes_per_iter: 8
+workers: 8
+seed: 0
+device: auto
+checkpoint_every: 10

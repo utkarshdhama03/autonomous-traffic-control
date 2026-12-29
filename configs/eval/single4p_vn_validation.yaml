@@ -1,0 +1,17 @@
+# Value-normalisation check: IPPO with and without value_norm vs tuned baselines (validation seeds 10100-10119).
+name: single4p_vn_validation
+scenarios: [configs/scenarios/single/single4p_high.yaml]
+controllers:
+  - {name: fixed_time, params: {tuned: results/tuning_single4p/tuned.yaml}}
+  - {name: actuated, params: {tuned: results/tuning_single4p/tuned.yaml}}
+  - {name: max_pressure, params: {tuned: results/tuning_single4p/tuned.yaml}}
+  - {name: max_pressure_space, params: {tuned: results/tuning_single4p/tuned.yaml}}
+  - {name: random}
+  - {name: ppo, label: ippo, params: {checkpoint: results/policies/single4p_ippo.pt}}
+  - {name: ppo, label: ippo_vn, params: {checkpoint: results/policies/single4p_ippo_vn.pt}}
+split: validation
+n_seeds: 20
+seed_offset: 100
+reference: actuated
+sim: {emissions: true}
+workers: 10

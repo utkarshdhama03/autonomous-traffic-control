@@ -1,0 +1,8 @@
+# Held out: never train on it. Irregular network never used in training; directional rush, peak 1.6x.
+name: heldout_irr46_rush
+network: {kind: irregular, rand_seed: 46, tls_layout: incoming, tls_join: true, rand_min_distance: 40, block_length: 160, turn_lanes: 1}
+demand:
+  rate_veh_per_hour: 3000
+  profile: [[0, 0.7], [1200, 1.6], [2400, 1.6], [3600, 0.9]]
+  od_windows:
+    - {start: 0, end: 3600, origin: {W: 3, N: 1, S: 1, E: 0.5}, destination: {E: 3, N: 1, S: 1, W: 0.5}}

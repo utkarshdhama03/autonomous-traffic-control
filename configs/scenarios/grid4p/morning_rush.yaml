@@ -1,0 +1,9 @@
+# 4-phase grid (one turn lane) version of the M3 scenario.
+# Directional inbound peak: demand ramps to 1.6x around minute 30, mostly west -> east.
+name: g4_morning_rush
+network: {kind: grid, rows: 4, cols: 4, block_length: 200, lanes: 2, turn_lanes: 1}
+demand:
+  rate_veh_per_hour: 4500
+  profile: [[0, 0.7], [1200, 1.6], [2400, 1.6], [3600, 0.9]]
+  od_windows:
+    - {start: 0, end: 3600, origin: {W: 3, N: 1, S: 1, E: 0.5}, destination: {E: 3, N: 1, S: 1, W: 0.5}}

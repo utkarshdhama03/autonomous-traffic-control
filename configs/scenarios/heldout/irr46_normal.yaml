@@ -1,0 +1,5 @@
+# Held out: never train on it. Irregular network never used in training; steady demand.
+name: heldout_irr46_normal
+network: {kind: irregular, rand_seed: 46, tls_layout: incoming, tls_join: true, rand_min_distance: 40, block_length: 160, turn_lanes: 1}
+demand:
+  rate_veh_per_hour: 3000

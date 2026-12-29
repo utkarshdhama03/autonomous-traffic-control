@@ -1,0 +1,30 @@
+# Policy check: the final policies (1 training seed each) each against its own untrained start, tuned
+# fixed-time and tuned actuated on the 4-phase grid (a training network), validation seeds
+# 10100-10104. Pass criteria: docs/DECISIONS.md (M5 pilot).
+name: policy_check
+scenarios:
+  - configs/scenarios/grid4p/accident.yaml
+  - configs/scenarios/grid4p/bad_weather.yaml
+  - configs/scenarios/grid4p/construction.yaml
+  - configs/scenarios/grid4p/emergency.yaml
+  - configs/scenarios/grid4p/evening_rush.yaml
+  - configs/scenarios/grid4p/morning_rush.yaml
+  - configs/scenarios/grid4p/normal.yaml
+  - configs/scenarios/grid4p/public_event.yaml
+  - configs/scenarios/grid4p/surge.yaml
+  - configs/scenarios/grid4p_extra/stress.yaml
+controllers:
+  - {name: fixed_time, params: {tuned: results/tuning_grid4p/tuned.yaml}}
+  - {name: actuated, params: {tuned: results/tuning_grid4p/tuned.yaml}}
+  - {name: ppo, label: untrained_ippo, params: {checkpoint: results/policies/final_untrained_ippo.pt}}
+  - {name: ppo, label: untrained_mappo, params: {checkpoint: results/policies/final_untrained_mappo.pt}}
+  - {name: ppo, label: untrained_gat, params: {checkpoint: results/policies/final_untrained_gat.pt}}
+  - {name: ppo, label: ippo, params: {checkpoint: results/policies/final_ippo.pt}}
+  - {name: ppo, label: mappo, params: {checkpoint: results/policies/final_mappo.pt}}
+  - {name: ppo, label: gat, params: {checkpoint: results/policies/final_gat.pt}}
+split: validation
+n_seeds: 5
+seed_offset: 100
+reference: fixed_time
+sim: {emissions: true}
+workers: 10

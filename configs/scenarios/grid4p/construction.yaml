@@ -1,0 +1,8 @@
+# 4-phase grid (one turn lane) version of the M3 scenario.
+# Long lane closure on one interior road for the whole run, with half the speed limit.
+name: g4_construction
+network: {kind: grid, rows: 4, cols: 4, block_length: 200, lanes: 2, turn_lanes: 1}
+demand:
+  rate_veh_per_hour: 4500
+events:
+  - {kind: construction, start: 0, end: 7200, lane: 0, closure_start: 0.2, closure_length: 0.35, speed_factor: 0.5}

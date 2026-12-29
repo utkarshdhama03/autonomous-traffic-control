@@ -1,0 +1,8 @@
+# 4-phase grid (one turn lane) version of the M3 scenario.
+# A stopped vehicle blocks one lane of an interior road for 20 minutes.
+name: g4_accident
+network: {kind: grid, rows: 4, cols: 4, block_length: 200, lanes: 2, turn_lanes: 1}
+demand:
+  rate_veh_per_hour: 4500
+events:
+  - {kind: accident, start: 900, duration: 1200, lane: 0}

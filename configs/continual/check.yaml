@@ -1,0 +1,10 @@
+# Promotion check only (no fine-tuning): is a deliberately worse policy rejected?
+#   uv run atcs continual configs/continual/check.yaml --candidate results/policies/final_untrained_ippo.pt
+name: check
+start: results/policies/final_ippo.pt
+recent: [configs/scenarios/grid4p/accident.yaml]
+recent_seeds: [9000]
+train: {name: unused, env: {horizon: 3600}, ppo: {hidden: 64, value_norm: true}, iterations: 1, seed: 3}
+check: [configs/scenarios/grid4p/normal.yaml, configs/scenarios/grid4p/accident.yaml]
+check_seeds: 5
+workers: 10

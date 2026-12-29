@@ -1,0 +1,8 @@
+# 4-phase grid (one turn lane) version of the M3 scenario.
+# Normal demand (4500 veh/h) plus about 20 emergency vehicles per hour.
+name: g4_emergency
+network: {kind: grid, rows: 4, cols: 4, block_length: 200, lanes: 2, turn_lanes: 1}
+demand:
+  rate_veh_per_hour: 4500
+events:
+  - {kind: emergency, per_hour: 20}

@@ -1,0 +1,1503 @@
+{
+  "network": "data/networks/greater_noida/current.net.xml",
+  "version": "current",
+  "count_section_edges": [
+    "1392918733#1",
+    "63223331"
+  ],
+  "direction_note": "pari_to_alpha and alpha_to_pari are the two carriageways of the counted section",
+  "geometry": {
+    "pari_to_alpha": [
+      "1392918733#0",
+      "1392918733#1",
+      "1392918733#2"
+    ],
+    "alpha_to_pari": [
+      "63223331"
+    ],
+    "side_edges": [
+      "87176930",
+      "87176953"
+    ],
+    "rings": {
+      "pari_chowk": [
+        "784810095",
+        "784810129",
+        "784810151",
+        "784810212",
+        "784810254",
+        "784810371"
+      ],
+      "alpha_circle": [
+        "784810156",
+        "784810249",
+        "784810417",
+        "784810454",
+        "784810545",
+        "784810579"
+      ]
+    },
+    "stages": {
+      "road": [
+        "1392918733#0",
+        "1392918733#1",
+        "1392918733#2",
+        "63223331"
+      ],
+      "road_merges": [
+        "1392918733#0",
+        "1392918733#1",
+        "1392918733#2",
+        "63223331",
+        "87176930",
+        "87176953"
+      ],
+      "road_pari": [
+        "1392918733#0",
+        "1392918733#1",
+        "1392918733#2",
+        "188049690",
+        "63223279",
+        "63223282",
+        "63223319#0",
+        "63223319#0-AddedOffRampEdge",
+        "63223327#0",
+        "63223327#1",
+        "63223327#2",
+        "63223331",
+        "753900885",
+        "753900886",
+        "753900904",
+        "87176930",
+        "87176953"
+      ],
+      "road_both": [
+        "1392918733#0",
+        "1392918733#1",
+        "1392918733#2",
+        "1392918734",
+        "1392918735",
+        "188049690",
+        "63217143#0",
+        "63217215#8",
+        "63223279",
+        "63223282",
+        "63223318",
+        "63223319#0",
+        "63223319#0-AddedOffRampEdge",
+        "63223326",
+        "63223327#0",
+        "63223327#1",
+        "63223327#2",
+        "63223331",
+        "652138108",
+        "753900885",
+        "753900886",
+        "753900887#0",
+        "753900887#1",
+        "753900887#2",
+        "753900904",
+        "87176930",
+        "87176953"
+      ]
+    }
+  },
+  "static": {
+    "road": [
+      {
+        "edge": "1392918733#0",
+        "lanes": 3,
+        "length_m": 123.4,
+        "to_node": "1013675389",
+        "node_type": "priority",
+        "lanes_with_connection": 3,
+        "to": [
+          "1392918733#1 (lanes 3, M)",
+          "87176930 (lanes 1, M)"
+        ]
+      },
+      {
+        "edge": "1392918733#1",
+        "lanes": 3,
+        "length_m": 154.6,
+        "to_node": "1013678608",
+        "node_type": "priority",
+        "lanes_with_connection": 3,
+        "to": [
+          "1392918733#2 (lanes 3, M)"
+        ]
+      },
+      {
+        "edge": "1392918733#2",
+        "lanes": 3,
+        "length_m": 58.3,
+        "to_node": "784810249",
+        "node_type": "priority",
+        "lanes_with_connection": 3,
+        "to": [
+          "1392918734 (lanes 3, m)"
+        ]
+      },
+      {
+        "edge": "63223331",
+        "lanes": 3,
+        "length_m": 355.9,
+        "to_node": "784810254",
+        "node_type": "priority",
+        "lanes_with_connection": 3,
+        "to": [
+          "63223327#0 (lanes 3, m)"
+        ]
+      }
+    ],
+    "rings": {
+      "pari_chowk": {
+        "ring_lanes": [
+          3
+        ],
+        "ring_length_m": 143.0,
+        "entries": [
+          {
+            "edge": "63223279",
+            "type": "highway.secondary",
+            "lanes": 3,
+            "lanes_into_ring": 3,
+            "right_of_way": [
+              "m"
+            ]
+          },
+          {
+            "edge": "188049690",
+            "type": "highway.motorway",
+            "lanes": 3,
+            "lanes_into_ring": 3,
+            "right_of_way": [
+              "m"
+            ]
+          },
+          {
+            "edge": "63223331",
+            "type": "highway.secondary",
+            "lanes": 3,
+            "lanes_into_ring": 3,
+            "right_of_way": [
+              "m"
+            ]
+          }
+        ]
+      },
+      "alpha_circle": {
+        "ring_lanes": [
+          3
+        ],
+        "ring_length_m": 92.1,
+        "entries": [
+          {
+            "edge": "1392918733#2",
+            "type": "highway.secondary",
+            "lanes": 3,
+            "lanes_into_ring": 3,
+            "right_of_way": [
+              "m"
+            ]
+          },
+          {
+            "edge": "63217215#8",
+            "type": "highway.secondary",
+            "lanes": 3,
+            "lanes_into_ring": 3,
+            "right_of_way": [
+              "m"
+            ]
+          },
+          {
+            "edge": "652138108",
+            "type": "highway.tertiary",
+            "lanes": 1,
+            "lanes_into_ring": 1,
+            "right_of_way": [
+              "m"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "seeds": [
+    0,
+    1
+  ],
+  "runs": [
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 1.6,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 5020,
+      "mean_depart_delay_s": 0.5,
+      "gridlock": false,
+      "flow_pari_to_alpha": 3028.8,
+      "routed_pari_to_alpha": 3020.4,
+      "flow_alpha_to_pari": 3007.2,
+      "routed_alpha_to_pari": 3003.6
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 3.2,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 5020,
+      "mean_depart_delay_s": 0.5,
+      "gridlock": false,
+      "flow_pari_to_alpha": 3030.0,
+      "routed_pari_to_alpha": 3020.4,
+      "flow_alpha_to_pari": 3007.2,
+      "routed_alpha_to_pari": 3003.6
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 1.1,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 4965,
+      "mean_depart_delay_s": 0.5,
+      "gridlock": false,
+      "flow_pari_to_alpha": 2953.2,
+      "routed_pari_to_alpha": 2952.0,
+      "flow_alpha_to_pari": 3007.2,
+      "routed_alpha_to_pari": 3006.0
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 2.6,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 4965,
+      "mean_depart_delay_s": 0.5,
+      "gridlock": false,
+      "flow_pari_to_alpha": 2953.2,
+      "routed_pari_to_alpha": 2952.0,
+      "flow_alpha_to_pari": 3007.2,
+      "routed_alpha_to_pari": 3006.0
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 1.7,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 7525,
+      "mean_depart_delay_s": 9.7,
+      "gridlock": false,
+      "flow_pari_to_alpha": 4489.2,
+      "routed_pari_to_alpha": 4524.0,
+      "flow_alpha_to_pari": 4503.6,
+      "routed_alpha_to_pari": 4506.0
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 5.7,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 7525,
+      "mean_depart_delay_s": 11.8,
+      "gridlock": false,
+      "flow_pari_to_alpha": 4480.8,
+      "routed_pari_to_alpha": 4524.0,
+      "flow_alpha_to_pari": 4482.0,
+      "routed_alpha_to_pari": 4506.0
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 1.7,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 7562,
+      "mean_depart_delay_s": 4.9,
+      "gridlock": false,
+      "flow_pari_to_alpha": 4519.2,
+      "routed_pari_to_alpha": 4555.2,
+      "flow_alpha_to_pari": 4527.6,
+      "routed_alpha_to_pari": 4519.2
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 5.6,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 7562,
+      "mean_depart_delay_s": 8.7,
+      "gridlock": false,
+      "flow_pari_to_alpha": 4491.6,
+      "routed_pari_to_alpha": 4555.2,
+      "flow_alpha_to_pari": 4524.0,
+      "routed_alpha_to_pari": 4519.2
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 6.1,
+      "not_inserted_in_window": 470,
+      "scheduled_in_window": 10134,
+      "mean_depart_delay_s": 603.7,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4622.4,
+      "routed_pari_to_alpha": 6129.6,
+      "flow_alpha_to_pari": 4666.8,
+      "routed_alpha_to_pari": 6031.2
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 13.4,
+      "not_inserted_in_window": 625,
+      "scheduled_in_window": 10134,
+      "mean_depart_delay_s": 636.2,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4551.6,
+      "routed_pari_to_alpha": 6129.6,
+      "flow_alpha_to_pari": 4610.4,
+      "routed_alpha_to_pari": 6031.2
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 6.7,
+      "not_inserted_in_window": 404,
+      "scheduled_in_window": 10083,
+      "mean_depart_delay_s": 594.9,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4654.8,
+      "routed_pari_to_alpha": 6069.6,
+      "flow_alpha_to_pari": 4651.2,
+      "routed_alpha_to_pari": 6030.0
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 13.0,
+      "not_inserted_in_window": 472,
+      "scheduled_in_window": 10083,
+      "mean_depart_delay_s": 610.4,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4616.4,
+      "routed_pari_to_alpha": 6069.6,
+      "flow_alpha_to_pari": 4617.6,
+      "routed_alpha_to_pari": 6030.0
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 16000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 15.4,
+      "not_inserted_in_window": 4546,
+      "scheduled_in_window": 13490,
+      "mean_depart_delay_s": 1243.8,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4604.4,
+      "routed_pari_to_alpha": 8176.8,
+      "flow_alpha_to_pari": 4647.6,
+      "routed_alpha_to_pari": 8011.2
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 16000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 21.9,
+      "not_inserted_in_window": 4607,
+      "scheduled_in_window": 13490,
+      "mean_depart_delay_s": 1251.3,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4581.6,
+      "routed_pari_to_alpha": 8176.8,
+      "flow_alpha_to_pari": 4609.2,
+      "routed_alpha_to_pari": 8011.2
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 16000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 15.1,
+      "not_inserted_in_window": 4405,
+      "scheduled_in_window": 13458,
+      "mean_depart_delay_s": 1219.4,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4690.8,
+      "routed_pari_to_alpha": 8058.0,
+      "flow_alpha_to_pari": 4651.2,
+      "routed_alpha_to_pari": 8091.6
+    },
+    {
+      "stage": "road",
+      "rate_veh_per_hour": 16000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 20.3,
+      "not_inserted_in_window": 4495,
+      "scheduled_in_window": 13458,
+      "mean_depart_delay_s": 1233.1,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4671.6,
+      "routed_pari_to_alpha": 8058.0,
+      "flow_alpha_to_pari": 4617.6,
+      "routed_alpha_to_pari": 8091.6
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 1.1,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 5020,
+      "mean_depart_delay_s": 49.1,
+      "gridlock": false,
+      "flow_pari_to_alpha": 2734.8,
+      "routed_pari_to_alpha": 2725.2,
+      "flow_alpha_to_pari": 2918.4,
+      "routed_alpha_to_pari": 2913.6
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 2.6,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 5020,
+      "mean_depart_delay_s": 51.1,
+      "gridlock": false,
+      "flow_pari_to_alpha": 2737.2,
+      "routed_pari_to_alpha": 2725.2,
+      "flow_alpha_to_pari": 2918.4,
+      "routed_alpha_to_pari": 2913.6
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 1.3,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 4965,
+      "mean_depart_delay_s": 56.9,
+      "gridlock": false,
+      "flow_pari_to_alpha": 2665.2,
+      "routed_pari_to_alpha": 2665.2,
+      "flow_alpha_to_pari": 2904.0,
+      "routed_alpha_to_pari": 2902.8
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 2.5,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 4965,
+      "mean_depart_delay_s": 55.2,
+      "gridlock": false,
+      "flow_pari_to_alpha": 2665.2,
+      "routed_pari_to_alpha": 2665.2,
+      "flow_alpha_to_pari": 2904.0,
+      "routed_alpha_to_pari": 2902.8
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 1.7,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 7525,
+      "mean_depart_delay_s": 66.7,
+      "gridlock": false,
+      "flow_pari_to_alpha": 4064.4,
+      "routed_pari_to_alpha": 4069.2,
+      "flow_alpha_to_pari": 4386.0,
+      "routed_alpha_to_pari": 4386.0
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 5.6,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 7525,
+      "mean_depart_delay_s": 64.4,
+      "gridlock": false,
+      "flow_pari_to_alpha": 4063.2,
+      "routed_pari_to_alpha": 4069.2,
+      "flow_alpha_to_pari": 4382.4,
+      "routed_alpha_to_pari": 4386.0
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 1.9,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 7562,
+      "mean_depart_delay_s": 71.7,
+      "gridlock": false,
+      "flow_pari_to_alpha": 4084.8,
+      "routed_pari_to_alpha": 4117.2,
+      "flow_alpha_to_pari": 4352.4,
+      "routed_alpha_to_pari": 4354.8
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 5.7,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 7562,
+      "mean_depart_delay_s": 72.1,
+      "gridlock": false,
+      "flow_pari_to_alpha": 4089.6,
+      "routed_pari_to_alpha": 4117.2,
+      "flow_alpha_to_pari": 4352.4,
+      "routed_alpha_to_pari": 4354.8
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 5.8,
+      "not_inserted_in_window": 432,
+      "scheduled_in_window": 10134,
+      "mean_depart_delay_s": 575.3,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4276.8,
+      "routed_pari_to_alpha": 5534.4,
+      "flow_alpha_to_pari": 4724.4,
+      "routed_alpha_to_pari": 5868.0
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 11.7,
+      "not_inserted_in_window": 532,
+      "scheduled_in_window": 10134,
+      "mean_depart_delay_s": 608.5,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4222.8,
+      "routed_pari_to_alpha": 5534.4,
+      "flow_alpha_to_pari": 4636.8,
+      "routed_alpha_to_pari": 5868.0
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 5.8,
+      "not_inserted_in_window": 362,
+      "scheduled_in_window": 10083,
+      "mean_depart_delay_s": 567.4,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4362.0,
+      "routed_pari_to_alpha": 5490.0,
+      "flow_alpha_to_pari": 4641.6,
+      "routed_alpha_to_pari": 5809.2
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 11.6,
+      "not_inserted_in_window": 458,
+      "scheduled_in_window": 10083,
+      "mean_depart_delay_s": 589.8,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4297.2,
+      "routed_pari_to_alpha": 5490.0,
+      "flow_alpha_to_pari": 4593.6,
+      "routed_alpha_to_pari": 5809.2
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 16000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 16.5,
+      "not_inserted_in_window": 4491,
+      "scheduled_in_window": 13490,
+      "mean_depart_delay_s": 1223.9,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4260.0,
+      "routed_pari_to_alpha": 7381.2,
+      "flow_alpha_to_pari": 4687.2,
+      "routed_alpha_to_pari": 7790.4
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 16000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 28.5,
+      "not_inserted_in_window": 4577,
+      "scheduled_in_window": 13490,
+      "mean_depart_delay_s": 1240.9,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4240.8,
+      "routed_pari_to_alpha": 7381.2,
+      "flow_alpha_to_pari": 4602.0,
+      "routed_alpha_to_pari": 7790.4
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 16000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 20.6,
+      "not_inserted_in_window": 4395,
+      "scheduled_in_window": 13458,
+      "mean_depart_delay_s": 1207.3,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4364.4,
+      "routed_pari_to_alpha": 7280.4,
+      "flow_alpha_to_pari": 4630.8,
+      "routed_alpha_to_pari": 7802.4
+    },
+    {
+      "stage": "road_merges",
+      "rate_veh_per_hour": 16000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 41.3,
+      "not_inserted_in_window": 4489,
+      "scheduled_in_window": 13458,
+      "mean_depart_delay_s": 1223.1,
+      "gridlock": true,
+      "flow_pari_to_alpha": 4302.0,
+      "routed_pari_to_alpha": 7280.4,
+      "flow_alpha_to_pari": 4569.6,
+      "routed_alpha_to_pari": 7802.4
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 3000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 10.9,
+      "not_inserted_in_window": 241,
+      "scheduled_in_window": 2477,
+      "mean_depart_delay_s": 105.7,
+      "gridlock": true,
+      "flow_pari_to_alpha": 715.2,
+      "routed_pari_to_alpha": 1088.4,
+      "flow_alpha_to_pari": 848.4,
+      "routed_alpha_to_pari": 951.6
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 3000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 119.8,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 2477,
+      "mean_depart_delay_s": 8.8,
+      "gridlock": false,
+      "flow_pari_to_alpha": 879.6,
+      "routed_pari_to_alpha": 1088.4,
+      "flow_alpha_to_pari": 950.4,
+      "routed_alpha_to_pari": 951.6
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 3000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 9.2,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 2504,
+      "mean_depart_delay_s": 1.2,
+      "gridlock": false,
+      "flow_pari_to_alpha": 902.4,
+      "routed_pari_to_alpha": 1075.2,
+      "flow_alpha_to_pari": 920.4,
+      "routed_alpha_to_pari": 921.6
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 3000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 109.4,
+      "not_inserted_in_window": 1332,
+      "scheduled_in_window": 2504,
+      "mean_depart_delay_s": 919.8,
+      "gridlock": true,
+      "flow_pari_to_alpha": 301.2,
+      "routed_pari_to_alpha": 1075.2,
+      "flow_alpha_to_pari": 447.6,
+      "routed_alpha_to_pari": 921.6
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 18.3,
+      "not_inserted_in_window": 2086,
+      "scheduled_in_window": 4965,
+      "mean_depart_delay_s": 1119.5,
+      "gridlock": true,
+      "flow_pari_to_alpha": 830.4,
+      "routed_pari_to_alpha": 2103.6,
+      "flow_alpha_to_pari": 504.0,
+      "routed_alpha_to_pari": 1934.4
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 162.1,
+      "not_inserted_in_window": 2111,
+      "scheduled_in_window": 4965,
+      "mean_depart_delay_s": 1158.3,
+      "gridlock": true,
+      "flow_pari_to_alpha": 908.4,
+      "routed_pari_to_alpha": 2103.6,
+      "flow_alpha_to_pari": 507.6,
+      "routed_alpha_to_pari": 1934.4
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 15.6,
+      "not_inserted_in_window": 2879,
+      "scheduled_in_window": 5007,
+      "mean_depart_delay_s": 1327.1,
+      "gridlock": true,
+      "flow_pari_to_alpha": 754.8,
+      "routed_pari_to_alpha": 2103.6,
+      "flow_alpha_to_pari": 556.8,
+      "routed_alpha_to_pari": 1936.8
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 171.1,
+      "not_inserted_in_window": 2369,
+      "scheduled_in_window": 5007,
+      "mean_depart_delay_s": 1297.9,
+      "gridlock": true,
+      "flow_pari_to_alpha": 870.0,
+      "routed_pari_to_alpha": 2103.6,
+      "flow_alpha_to_pari": 568.8,
+      "routed_alpha_to_pari": 1936.8
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 34.9,
+      "not_inserted_in_window": 5638,
+      "scheduled_in_window": 7501,
+      "mean_depart_delay_s": 1781.1,
+      "gridlock": true,
+      "flow_pari_to_alpha": 754.8,
+      "routed_pari_to_alpha": 3216.0,
+      "flow_alpha_to_pari": 519.6,
+      "routed_alpha_to_pari": 2899.2
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 265.8,
+      "not_inserted_in_window": 4902,
+      "scheduled_in_window": 7501,
+      "mean_depart_delay_s": 1739.0,
+      "gridlock": true,
+      "flow_pari_to_alpha": 877.2,
+      "routed_pari_to_alpha": 3216.0,
+      "flow_alpha_to_pari": 362.4,
+      "routed_alpha_to_pari": 2899.2
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 43.4,
+      "not_inserted_in_window": 5532,
+      "scheduled_in_window": 7525,
+      "mean_depart_delay_s": 1800.1,
+      "gridlock": true,
+      "flow_pari_to_alpha": 848.4,
+      "routed_pari_to_alpha": 3159.6,
+      "flow_alpha_to_pari": 482.4,
+      "routed_alpha_to_pari": 2904.0
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 255.0,
+      "not_inserted_in_window": 5191,
+      "scheduled_in_window": 7525,
+      "mean_depart_delay_s": 1832.9,
+      "gridlock": true,
+      "flow_pari_to_alpha": 832.8,
+      "routed_pari_to_alpha": 3159.6,
+      "flow_alpha_to_pari": 339.6,
+      "routed_alpha_to_pari": 2904.0
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 43.5,
+      "not_inserted_in_window": 9765,
+      "scheduled_in_window": 10009,
+      "mean_depart_delay_s": 2328.1,
+      "gridlock": true,
+      "flow_pari_to_alpha": 61.2,
+      "routed_pari_to_alpha": 4333.2,
+      "flow_alpha_to_pari": 148.8,
+      "routed_alpha_to_pari": 3910.8
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 263.6,
+      "not_inserted_in_window": 7852,
+      "scheduled_in_window": 10009,
+      "mean_depart_delay_s": 2015.3,
+      "gridlock": true,
+      "flow_pari_to_alpha": 918.0,
+      "routed_pari_to_alpha": 4333.2,
+      "flow_alpha_to_pari": 510.0,
+      "routed_alpha_to_pari": 3910.8
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 47.9,
+      "not_inserted_in_window": 9243,
+      "scheduled_in_window": 10096,
+      "mean_depart_delay_s": 2179.3,
+      "gridlock": true,
+      "flow_pari_to_alpha": 494.4,
+      "routed_pari_to_alpha": 4245.6,
+      "flow_alpha_to_pari": 430.8,
+      "routed_alpha_to_pari": 3914.4
+    },
+    {
+      "stage": "road_pari",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 254.1,
+      "not_inserted_in_window": 7943,
+      "scheduled_in_window": 10096,
+      "mean_depart_delay_s": 2016.7,
+      "gridlock": true,
+      "flow_pari_to_alpha": 817.2,
+      "routed_pari_to_alpha": 4245.6,
+      "flow_alpha_to_pari": 247.2,
+      "routed_alpha_to_pari": 3914.4
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 3000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 6.0,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 2477,
+      "mean_depart_delay_s": 0.8,
+      "gridlock": false,
+      "flow_pari_to_alpha": 591.6,
+      "routed_pari_to_alpha": 729.6,
+      "flow_alpha_to_pari": 699.6,
+      "routed_alpha_to_pari": 698.4
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 3000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 67.6,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 2477,
+      "mean_depart_delay_s": 0.9,
+      "gridlock": false,
+      "flow_pari_to_alpha": 543.6,
+      "routed_pari_to_alpha": 729.6,
+      "flow_alpha_to_pari": 703.2,
+      "routed_alpha_to_pari": 698.4
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 3000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 8.5,
+      "not_inserted_in_window": 46,
+      "scheduled_in_window": 2504,
+      "mean_depart_delay_s": 28.6,
+      "gridlock": true,
+      "flow_pari_to_alpha": 469.2,
+      "routed_pari_to_alpha": 726.0,
+      "flow_alpha_to_pari": 673.2,
+      "routed_alpha_to_pari": 687.6
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 3000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 105.9,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 2504,
+      "mean_depart_delay_s": 22.2,
+      "gridlock": true,
+      "flow_pari_to_alpha": 511.2,
+      "routed_pari_to_alpha": 726.0,
+      "flow_alpha_to_pari": 681.6,
+      "routed_alpha_to_pari": 687.6
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 7.7,
+      "not_inserted_in_window": 4112,
+      "scheduled_in_window": 4965,
+      "mean_depart_delay_s": 1806.6,
+      "gridlock": true,
+      "flow_pari_to_alpha": 169.2,
+      "routed_pari_to_alpha": 1419.6,
+      "flow_alpha_to_pari": 0.0,
+      "routed_alpha_to_pari": 1357.2
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 201.4,
+      "not_inserted_in_window": 1835,
+      "scheduled_in_window": 4965,
+      "mean_depart_delay_s": 956.1,
+      "gridlock": true,
+      "flow_pari_to_alpha": 722.4,
+      "routed_pari_to_alpha": 1419.6,
+      "flow_alpha_to_pari": 583.2,
+      "routed_alpha_to_pari": 1357.2
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 4.6,
+      "not_inserted_in_window": 4919,
+      "scheduled_in_window": 5007,
+      "mean_depart_delay_s": 2332.8,
+      "gridlock": true,
+      "flow_pari_to_alpha": 0.0,
+      "routed_pari_to_alpha": 1429.2,
+      "flow_alpha_to_pari": 0.0,
+      "routed_alpha_to_pari": 1309.2
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 6000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 202.6,
+      "not_inserted_in_window": 2140,
+      "scheduled_in_window": 5007,
+      "mean_depart_delay_s": 1112.1,
+      "gridlock": true,
+      "flow_pari_to_alpha": 758.4,
+      "routed_pari_to_alpha": 1429.2,
+      "flow_alpha_to_pari": 409.2,
+      "routed_alpha_to_pari": 1309.2
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 24.1,
+      "not_inserted_in_window": 5881,
+      "scheduled_in_window": 7501,
+      "mean_depart_delay_s": 1784.0,
+      "gridlock": true,
+      "flow_pari_to_alpha": 445.2,
+      "routed_pari_to_alpha": 2186.4,
+      "flow_alpha_to_pari": 392.4,
+      "routed_alpha_to_pari": 1993.2
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 247.5,
+      "not_inserted_in_window": 4559,
+      "scheduled_in_window": 7501,
+      "mean_depart_delay_s": 1631.1,
+      "gridlock": true,
+      "flow_pari_to_alpha": 838.8,
+      "routed_pari_to_alpha": 2186.4,
+      "flow_alpha_to_pari": 404.4,
+      "routed_alpha_to_pari": 1993.2
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 46.2,
+      "not_inserted_in_window": 4490,
+      "scheduled_in_window": 7525,
+      "mean_depart_delay_s": 1638.0,
+      "gridlock": true,
+      "flow_pari_to_alpha": 765.6,
+      "routed_pari_to_alpha": 2192.4,
+      "flow_alpha_to_pari": 571.2,
+      "routed_alpha_to_pari": 2013.6
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 9000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 239.8,
+      "not_inserted_in_window": 4893,
+      "scheduled_in_window": 7525,
+      "mean_depart_delay_s": 1731.9,
+      "gridlock": true,
+      "flow_pari_to_alpha": 752.4,
+      "routed_pari_to_alpha": 2192.4,
+      "flow_alpha_to_pari": 391.2,
+      "routed_alpha_to_pari": 2013.6
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 10.8,
+      "not_inserted_in_window": 9915,
+      "scheduled_in_window": 10009,
+      "mean_depart_delay_s": 2355.9,
+      "gridlock": true,
+      "flow_pari_to_alpha": 91.2,
+      "routed_pari_to_alpha": 2959.2,
+      "flow_alpha_to_pari": 192.0,
+      "routed_alpha_to_pari": 2616.0
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 243.5,
+      "not_inserted_in_window": 7568,
+      "scheduled_in_window": 10009,
+      "mean_depart_delay_s": 1968.5,
+      "gridlock": true,
+      "flow_pari_to_alpha": 826.8,
+      "routed_pari_to_alpha": 2959.2,
+      "flow_alpha_to_pari": 400.8,
+      "routed_alpha_to_pari": 2616.0
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 23.4,
+      "not_inserted_in_window": 9456,
+      "scheduled_in_window": 10096,
+      "mean_depart_delay_s": 2222.9,
+      "gridlock": true,
+      "flow_pari_to_alpha": 216.0,
+      "routed_pari_to_alpha": 2947.2,
+      "flow_alpha_to_pari": 468.0,
+      "routed_alpha_to_pari": 2710.8
+    },
+    {
+      "stage": "road_both",
+      "rate_veh_per_hour": 12000.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 243.7,
+      "not_inserted_in_window": 7826,
+      "scheduled_in_window": 10096,
+      "mean_depart_delay_s": 2008.4,
+      "gridlock": true,
+      "flow_pari_to_alpha": 826.8,
+      "routed_pari_to_alpha": 2947.2,
+      "flow_alpha_to_pari": 324.0,
+      "routed_alpha_to_pari": 2710.8
+    },
+    {
+      "stage": "full",
+      "rate_veh_per_hour": 2500.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 12.3,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 2083,
+      "mean_depart_delay_s": 0.7,
+      "gridlock": true,
+      "flow_pari_to_alpha": 518.4,
+      "routed_pari_to_alpha": 543.6,
+      "flow_alpha_to_pari": 606.0,
+      "routed_alpha_to_pari": 637.2
+    },
+    {
+      "stage": "full",
+      "rate_veh_per_hour": 2500.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 27.2,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 2083,
+      "mean_depart_delay_s": 0.7,
+      "gridlock": true,
+      "flow_pari_to_alpha": 518.4,
+      "routed_pari_to_alpha": 543.6,
+      "flow_alpha_to_pari": 603.6,
+      "routed_alpha_to_pari": 637.2
+    },
+    {
+      "stage": "full",
+      "rate_veh_per_hour": 2500.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 12.4,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 2084,
+      "mean_depart_delay_s": 1.0,
+      "gridlock": true,
+      "flow_pari_to_alpha": 561.6,
+      "routed_pari_to_alpha": 574.8,
+      "flow_alpha_to_pari": 589.2,
+      "routed_alpha_to_pari": 573.6
+    },
+    {
+      "stage": "full",
+      "rate_veh_per_hour": 2500.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 52.6,
+      "not_inserted_in_window": 16,
+      "scheduled_in_window": 2084,
+      "mean_depart_delay_s": 13.8,
+      "gridlock": true,
+      "flow_pari_to_alpha": 559.2,
+      "routed_pari_to_alpha": 574.8,
+      "flow_alpha_to_pari": 262.8,
+      "routed_alpha_to_pari": 573.6
+    },
+    {
+      "stage": "full",
+      "rate_veh_per_hour": 3500.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 16.2,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 2895,
+      "mean_depart_delay_s": 2.7,
+      "gridlock": true,
+      "flow_pari_to_alpha": 742.8,
+      "routed_pari_to_alpha": 745.2,
+      "flow_alpha_to_pari": 842.4,
+      "routed_alpha_to_pari": 871.2
+    },
+    {
+      "stage": "full",
+      "rate_veh_per_hour": 3500.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 44.1,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 2895,
+      "mean_depart_delay_s": 1.1,
+      "gridlock": true,
+      "flow_pari_to_alpha": 726.0,
+      "routed_pari_to_alpha": 745.2,
+      "flow_alpha_to_pari": 841.2,
+      "routed_alpha_to_pari": 871.2
+    },
+    {
+      "stage": "full",
+      "rate_veh_per_hour": 3500.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 19.1,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 2934,
+      "mean_depart_delay_s": 4.7,
+      "gridlock": true,
+      "flow_pari_to_alpha": 801.6,
+      "routed_pari_to_alpha": 822.0,
+      "flow_alpha_to_pari": 804.0,
+      "routed_alpha_to_pari": 799.2
+    },
+    {
+      "stage": "full",
+      "rate_veh_per_hour": 3500.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 43.9,
+      "not_inserted_in_window": 0,
+      "scheduled_in_window": 2934,
+      "mean_depart_delay_s": 2.9,
+      "gridlock": true,
+      "flow_pari_to_alpha": 808.8,
+      "routed_pari_to_alpha": 822.0,
+      "flow_alpha_to_pari": 798.0,
+      "routed_alpha_to_pari": 799.2
+    },
+    {
+      "stage": "full",
+      "rate_veh_per_hour": 5500.0,
+      "seed": 0,
+      "lateral_resolution": null,
+      "wall_s": 38.3,
+      "not_inserted_in_window": 32,
+      "scheduled_in_window": 4556,
+      "mean_depart_delay_s": 164.4,
+      "gridlock": true,
+      "flow_pari_to_alpha": 688.8,
+      "routed_pari_to_alpha": 1171.2,
+      "flow_alpha_to_pari": 1149.6,
+      "routed_alpha_to_pari": 1366.8
+    },
+    {
+      "stage": "full",
+      "rate_veh_per_hour": 5500.0,
+      "seed": 0,
+      "lateral_resolution": 0.8,
+      "wall_s": 146.4,
+      "not_inserted_in_window": 76,
+      "scheduled_in_window": 4556,
+      "mean_depart_delay_s": 148.1,
+      "gridlock": true,
+      "flow_pari_to_alpha": 758.4,
+      "routed_pari_to_alpha": 1171.2,
+      "flow_alpha_to_pari": 1071.6,
+      "routed_alpha_to_pari": 1366.8
+    },
+    {
+      "stage": "full",
+      "rate_veh_per_hour": 5500.0,
+      "seed": 1,
+      "lateral_resolution": null,
+      "wall_s": 37.5,
+      "not_inserted_in_window": 236,
+      "scheduled_in_window": 4608,
+      "mean_depart_delay_s": 266.3,
+      "gridlock": true,
+      "flow_pari_to_alpha": 862.8,
+      "routed_pari_to_alpha": 1263.6,
+      "flow_alpha_to_pari": 1010.4,
+      "routed_alpha_to_pari": 1316.4
+    },
+    {
+      "stage": "full",
+      "rate_veh_per_hour": 5500.0,
+      "seed": 1,
+      "lateral_resolution": 0.8,
+      "wall_s": 217.2,
+      "not_inserted_in_window": 1083,
+      "scheduled_in_window": 4608,
+      "mean_depart_delay_s": 514.8,
+      "gridlock": true,
+      "flow_pari_to_alpha": 144.0,
+      "routed_pari_to_alpha": 1263.6,
+      "flow_alpha_to_pari": 271.2,
+      "routed_alpha_to_pari": 1316.4
+    }
+  ],
+  "queue_snapshot": {
+    "stage": "road_pari",
+    "rate_veh_per_hour": 3000.0,
+    "seed": 0,
+    "top_halting_edges": {
+      "600": [
+        {
+          "edge": "63223279",
+          "halting": 21,
+          "lanes": 3,
+          "to_node": "784810095"
+        },
+        {
+          "edge": "63223327#2",
+          "halting": 1,
+          "lanes": 3,
+          "to_node": "784810151"
+        }
+      ],
+      "1200": [
+        {
+          "edge": "63223279",
+          "halting": 36,
+          "lanes": 3,
+          "to_node": "784810095"
+        },
+        {
+          "edge": "63223327#2",
+          "halting": 1,
+          "lanes": 3,
+          "to_node": "784810151"
+        },
+        {
+          "edge": "87176953",
+          "halting": 1,
+          "lanes": 1,
+          "to_node": "1013678608"
+        }
+      ],
+      "1800": [
+        {
+          "edge": "63223279",
+          "halting": 67,
+          "lanes": 3,
+          "to_node": "784810095"
+        },
+        {
+          "edge": "87176953",
+          "halting": 2,
+          "lanes": 1,
+          "to_node": "1013678608"
+        }
+      ],
+      "2400": [
+        {
+          "edge": "63223279",
+          "halting": 138,
+          "lanes": 3,
+          "to_node": "784810095"
+        },
+        {
+          "edge": "63223327#1",
+          "halting": 2,
+          "lanes": 3,
+          "to_node": "784810095"
+        },
+        {
+          "edge": "63223327#0",
+          "halting": 1,
+          "lanes": 3,
+          "to_node": "784810371"
+        }
+      ]
+    },
+    "ring_merge_nodes": {
+      "784810095": {
+        "in": [
+          [
+            "63223279",
+            3
+          ],
+          [
+            "63223327#1",
+            3
+          ]
+        ],
+        "out": [
+          [
+            "63223327#2",
+            3
+          ]
+        ]
+      },
+      "784810212": {
+        "in": [
+          [
+            "188049690",
+            3
+          ],
+          [
+            "753900885",
+            3
+          ]
+        ],
+        "out": [
+          [
+            "753900904",
+            3
+          ]
+        ]
+      },
+      "784810254": {
+        "in": [
+          [
+            "63223331",
+            3
+          ],
+          [
+            "753900886",
+            3
+          ]
+        ],
+        "out": [
+          [
+            "63223327#0",
+            3
+          ]
+        ]
+      }
+    }
+  }
+}

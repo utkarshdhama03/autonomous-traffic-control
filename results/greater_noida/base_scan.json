@@ -1,0 +1,642 @@
+[
+  {
+    "rate_veh_per_hour": 2500.0,
+    "seed": 0,
+    "left_at_cap": 0,
+    "rule_300s_fires": false,
+    "max_arrival_gap_s": 225.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 430.98396319018406,
+    "pari_alpha_two_way_veh_per_h": 1124.4
+  },
+  {
+    "rate_veh_per_hour": 2500.0,
+    "seed": 1,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 541.0,
+    "last_arrival_types": [
+      "auto_rickshaw",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 423.6721708185054,
+    "pari_alpha_two_way_veh_per_h": 1150.8
+  },
+  {
+    "rate_veh_per_hour": 2500.0,
+    "seed": 2,
+    "left_at_cap": 28,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 1296.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 509.65487283003637,
+    "pari_alpha_two_way_veh_per_h": 1144.8
+  },
+  {
+    "rate_veh_per_hour": 2500.0,
+    "seed": 3,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 401.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 426.69487804878054,
+    "pari_alpha_two_way_veh_per_h": 1119.6
+  },
+  {
+    "rate_veh_per_hour": 2500.0,
+    "seed": 4,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 800.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 426.9047117296222,
+    "pari_alpha_two_way_veh_per_h": 1186.8
+  },
+  {
+    "rate_veh_per_hour": 2500.0,
+    "seed": 5,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 352.0,
+    "last_arrival_types": [
+      "auto_rickshaw",
+      "motorcycle",
+      "auto_rickshaw",
+      "motorcycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 403.81229797979796,
+    "pari_alpha_two_way_veh_per_h": 1081.2
+  },
+  {
+    "rate_veh_per_hour": 2500.0,
+    "seed": 6,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 1123.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 414.004902200489,
+    "pari_alpha_two_way_veh_per_h": 1150.8
+  },
+  {
+    "rate_veh_per_hour": 2500.0,
+    "seed": 7,
+    "left_at_cap": 0,
+    "rule_300s_fires": false,
+    "max_arrival_gap_s": 138.0,
+    "last_arrival_types": [
+      "car",
+      "truck",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 445.5373167752443,
+    "pari_alpha_two_way_veh_per_h": 1168.8
+  },
+  {
+    "rate_veh_per_hour": 2500.0,
+    "seed": 8,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 647.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 437.1682727272727,
+    "pari_alpha_two_way_veh_per_h": 1143.6
+  },
+  {
+    "rate_veh_per_hour": 2500.0,
+    "seed": 9,
+    "left_at_cap": 0,
+    "rule_300s_fires": false,
+    "max_arrival_gap_s": 217.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 419.3614474739374,
+    "pari_alpha_two_way_veh_per_h": 1135.2
+  },
+  {
+    "rate_veh_per_hour": 2000.0,
+    "seed": 0,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 736.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 416.46006125574274,
+    "pari_alpha_two_way_veh_per_h": 904.8
+  },
+  {
+    "rate_veh_per_hour": 2000.0,
+    "seed": 1,
+    "left_at_cap": 0,
+    "rule_300s_fires": false,
+    "max_arrival_gap_s": 75.0,
+    "last_arrival_types": [
+      "car",
+      "motorcycle",
+      "cycle",
+      "motorcycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 408.84470238095236,
+    "pari_alpha_two_way_veh_per_h": 892.8
+  },
+  {
+    "rate_veh_per_hour": 2000.0,
+    "seed": 2,
+    "left_at_cap": 0,
+    "rule_300s_fires": false,
+    "max_arrival_gap_s": 264.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 423.42098271604937,
+    "pari_alpha_two_way_veh_per_h": 930.0
+  },
+  {
+    "rate_veh_per_hour": 2000.0,
+    "seed": 3,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 417.0,
+    "last_arrival_types": [
+      "truck",
+      "car",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 415.7910828673106,
+    "pari_alpha_two_way_veh_per_h": 903.6
+  },
+  {
+    "rate_veh_per_hour": 2000.0,
+    "seed": 4,
+    "left_at_cap": 0,
+    "rule_300s_fires": false,
+    "max_arrival_gap_s": 56.0,
+    "last_arrival_types": [
+      "auto_rickshaw",
+      "auto_rickshaw",
+      "auto_rickshaw",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 416.760125,
+    "pari_alpha_two_way_veh_per_h": 919.2
+  },
+  {
+    "rate_veh_per_hour": 2000.0,
+    "seed": 5,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 477.0,
+    "last_arrival_types": [
+      "motorcycle",
+      "cycle",
+      "motorcycle",
+      "truck",
+      "cycle"
+    ],
+    "mean_time_in_system": 391.70898512221044,
+    "pari_alpha_two_way_veh_per_h": 897.6
+  },
+  {
+    "rate_veh_per_hour": 2000.0,
+    "seed": 6,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 325.0,
+    "last_arrival_types": [
+      "motorcycle",
+      "car",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 404.5180112474438,
+    "pari_alpha_two_way_veh_per_h": 921.6
+  },
+  {
+    "rate_veh_per_hour": 2000.0,
+    "seed": 7,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 470.0,
+    "last_arrival_types": [
+      "motorcycle",
+      "car",
+      "auto_rickshaw",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 432.8354041687849,
+    "pari_alpha_two_way_veh_per_h": 910.8
+  },
+  {
+    "rate_veh_per_hour": 2000.0,
+    "seed": 8,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 408.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 427.7789029322548,
+    "pari_alpha_two_way_veh_per_h": 922.8
+  },
+  {
+    "rate_veh_per_hour": 2000.0,
+    "seed": 9,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 403.0,
+    "last_arrival_types": [
+      "motorcycle",
+      "car",
+      "auto_rickshaw",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 400.9705202020202,
+    "pari_alpha_two_way_veh_per_h": 894.0
+  },
+  {
+    "rate_veh_per_hour": 1500.0,
+    "seed": 0,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 409.0,
+    "last_arrival_types": [
+      "cycle",
+      "motorcycle",
+      "car",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 406.0147434996486,
+    "pari_alpha_two_way_veh_per_h": 661.2
+  },
+  {
+    "rate_veh_per_hour": 1500.0,
+    "seed": 1,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 541.0,
+    "last_arrival_types": [
+      "car",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 401.09089866156785,
+    "pari_alpha_two_way_veh_per_h": 711.6
+  },
+  {
+    "rate_veh_per_hour": 1500.0,
+    "seed": 2,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 588.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 407.02588196286473,
+    "pari_alpha_two_way_veh_per_h": 698.4
+  },
+  {
+    "rate_veh_per_hour": 1500.0,
+    "seed": 3,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 1379.0,
+    "last_arrival_types": [
+      "car",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 410.29300475866756,
+    "pari_alpha_two_way_veh_per_h": 684.0
+  },
+  {
+    "rate_veh_per_hour": 1500.0,
+    "seed": 4,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 375.0,
+    "last_arrival_types": [
+      "motorcycle",
+      "auto_rickshaw",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 409.21444293478254,
+    "pari_alpha_two_way_veh_per_h": 680.4
+  },
+  {
+    "rate_veh_per_hour": 1500.0,
+    "seed": 5,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 639.0,
+    "last_arrival_types": [
+      "auto_rickshaw",
+      "auto_rickshaw",
+      "auto_rickshaw",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 385.05146685472494,
+    "pari_alpha_two_way_veh_per_h": 668.4
+  },
+  {
+    "rate_veh_per_hour": 1500.0,
+    "seed": 6,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 539.0,
+    "last_arrival_types": [
+      "motorcycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 392.9387423521414,
+    "pari_alpha_two_way_veh_per_h": 673.2
+  },
+  {
+    "rate_veh_per_hour": 1500.0,
+    "seed": 7,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 339.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 426.31821862348187,
+    "pari_alpha_two_way_veh_per_h": 691.2
+  },
+  {
+    "rate_veh_per_hour": 1500.0,
+    "seed": 8,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 419.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 418.832067114094,
+    "pari_alpha_two_way_veh_per_h": 705.6
+  },
+  {
+    "rate_veh_per_hour": 1500.0,
+    "seed": 9,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 419.0,
+    "last_arrival_types": [
+      "cycle",
+      "car",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 399.684372858122,
+    "pari_alpha_two_way_veh_per_h": 682.8
+  },
+  {
+    "rate_veh_per_hour": 1000.0,
+    "seed": 0,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 547.0,
+    "last_arrival_types": [
+      "car",
+      "motorcycle",
+      "cycle",
+      "motorcycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 397.0962610619469,
+    "pari_alpha_two_way_veh_per_h": 410.4
+  },
+  {
+    "rate_veh_per_hour": 1000.0,
+    "seed": 1,
+    "left_at_cap": 0,
+    "rule_300s_fires": false,
+    "max_arrival_gap_s": 209.0,
+    "last_arrival_types": [
+      "truck",
+      "car",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 407.5091578947368,
+    "pari_alpha_two_way_veh_per_h": 470.4
+  },
+  {
+    "rate_veh_per_hour": 1000.0,
+    "seed": 2,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 480.0,
+    "last_arrival_types": [
+      "auto_rickshaw",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 384.89433467741935,
+    "pari_alpha_two_way_veh_per_h": 444.0
+  },
+  {
+    "rate_veh_per_hour": 1000.0,
+    "seed": 3,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 861.0,
+    "last_arrival_types": [
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 413.92701629327905,
+    "pari_alpha_two_way_veh_per_h": 482.4
+  },
+  {
+    "rate_veh_per_hour": 1000.0,
+    "seed": 4,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 530.0,
+    "last_arrival_types": [
+      "truck",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 408.6065264187867,
+    "pari_alpha_two_way_veh_per_h": 480.0
+  },
+  {
+    "rate_veh_per_hour": 1000.0,
+    "seed": 5,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 534.0,
+    "last_arrival_types": [
+      "bus",
+      "motorcycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 374.2946209761163,
+    "pari_alpha_two_way_veh_per_h": 465.6
+  },
+  {
+    "rate_veh_per_hour": 1000.0,
+    "seed": 6,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 519.0,
+    "last_arrival_types": [
+      "car",
+      "cycle",
+      "car",
+      "truck",
+      "cycle"
+    ],
+    "mean_time_in_system": 378.3669408224674,
+    "pari_alpha_two_way_veh_per_h": 441.6
+  },
+  {
+    "rate_veh_per_hour": 1000.0,
+    "seed": 7,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 1115.0,
+    "last_arrival_types": [
+      "motorcycle",
+      "motorcycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 417.9831088082902,
+    "pari_alpha_two_way_veh_per_h": 458.4
+  },
+  {
+    "rate_veh_per_hour": 1000.0,
+    "seed": 8,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 477.0,
+    "last_arrival_types": [
+      "car",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 408.78751953125,
+    "pari_alpha_two_way_veh_per_h": 482.4
+  },
+  {
+    "rate_veh_per_hour": 1000.0,
+    "seed": 9,
+    "left_at_cap": 0,
+    "rule_300s_fires": true,
+    "max_arrival_gap_s": 333.0,
+    "last_arrival_types": [
+      "truck",
+      "cycle",
+      "cycle",
+      "cycle",
+      "cycle"
+    ],
+    "mean_time_in_system": 390.3527104722793,
+    "pari_alpha_two_way_veh_per_h": 446.4
+  }
+]

@@ -1,0 +1,21 @@
+# Does max-pressure jam on the 2-phase / 4-phase grid with our shield? Train seeds (design check).
+# Same design as the project author's rough test: 4 demand levels x 5 seeds = 20 runs per controller and grid.
+# Nothing here is tuned; controllers use their default parameters.
+name: gridlock_check_train
+scenarios:
+  - configs/scenarios/probe/grid2p_4500.yaml
+  - configs/scenarios/probe/grid2p_5000.yaml
+  - configs/scenarios/probe/grid2p_5500.yaml
+  - configs/scenarios/probe/grid2p_6000.yaml
+  - configs/scenarios/probe/grid4p_4500.yaml
+  - configs/scenarios/probe/grid4p_5000.yaml
+  - configs/scenarios/probe/grid4p_5500.yaml
+  - configs/scenarios/probe/grid4p_6000.yaml
+controllers:
+  - {name: fixed_time, label: fixed_time_untuned30, params: {default_green: 30}}
+  - {name: max_pressure}
+split: train
+n_seeds: 5
+reference: fixed_time_untuned30
+sim: {emissions: false}
+workers: 10

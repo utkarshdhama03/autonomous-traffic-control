@@ -1,0 +1,5 @@
+# Demand probe: 4x4 grid without dead-end approach roads (boundary nodes are entry points).
+name: uniform_noattach_4500
+network: {kind: grid, rows: 4, cols: 4, block_length: 200, lanes: 2, attach_roads: false}
+demand:
+  rate_veh_per_hour: 4500

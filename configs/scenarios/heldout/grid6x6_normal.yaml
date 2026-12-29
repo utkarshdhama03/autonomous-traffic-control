@@ -1,0 +1,5 @@
+# Held out: never train on it. Larger grid, 36 signals, 4 phases; steady demand.
+name: heldout_grid6x6_normal
+network: {kind: grid, rows: 6, cols: 6, block_length: 200, lanes: 2, turn_lanes: 1}
+demand:
+  rate_veh_per_hour: 6750

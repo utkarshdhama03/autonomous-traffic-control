@@ -1,0 +1,12 @@
+# Emergency priority on, on the scenario with emergency vehicles, validation seeds.
+name: ablation_emergency_on
+scenarios: [configs/scenarios/grid4p/emergency.yaml]
+controllers:
+  - {name: actuated, params: {tuned: results/tuning_grid4p/tuned.yaml}}
+  - {name: ppo, label: ippo_s0, params: {checkpoint: results/policies/final_ippo.pt}}
+split: validation
+n_seeds: 10
+seed_offset: 100
+reference: actuated
+sim: {emissions: true, emergency_priority: true}
+workers: 10

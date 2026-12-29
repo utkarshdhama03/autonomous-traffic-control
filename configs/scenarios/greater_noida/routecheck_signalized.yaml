@@ -1,0 +1,5 @@
+# Route check only (not a calibrated demand): generic boundary-to-boundary trips.
+name: gn_routecheck_signalized
+network: {kind: file, path: data/networks/greater_noida/signalized.net.xml}
+demand:
+  rate_veh_per_hour: 2000

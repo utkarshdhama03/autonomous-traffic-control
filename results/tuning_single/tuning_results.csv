@@ -1,0 +1,5 @@
+controller,objective,gridlock_rate,family,params
+fixed_time#0,44.052931034482754,0.0,fixed_time,"{""plans_dir"": ""results/tuning_single"", ""cycle_multiplier"": 1.0}"
+fixed_time#1,45.31370689655172,0.0,fixed_time,"{""plans_dir"": ""results/tuning_single"", ""cycle_multiplier"": 1.5}"
+fixed_time#2,46.669310344827586,0.0,fixed_time,"{""plans_dir"": ""results/tuning_single"", ""cycle_multiplier"": 2.0}"
+fixed_time#3,49.889137931034476,0.0,fixed_time,"{""plans_dir"": ""results/tuning_single"", ""cycle_multiplier"": 3.0}"

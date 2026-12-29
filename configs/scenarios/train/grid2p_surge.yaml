@@ -1,0 +1,6 @@
+# Training scenario: demand doubles for ten minutes.
+name: train_grid2p_surge
+network: {kind: grid, rows: 4, cols: 4, block_length: 200, lanes: 2}
+demand:
+  rate_veh_per_hour: 4500
+  profile: [[0, 1.0], [1499, 1.0], [1500, 2.0], [2100, 2.0], [2101, 1.0], [3600, 1.0]]
